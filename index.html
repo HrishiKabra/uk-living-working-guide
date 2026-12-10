@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Living and Working in the UK</title>
+<meta name="claude:search" content="A single-page online resource center for people who want to live and work in the United Kingdom. Readers scroll through visa routes and job search tools, a short Welsh language lesson with a quiz, country facts with a map, the annual calendar, colonial and decolonial history, identity and belonging, and advice from people who have lived there. It looks like a clean British travel guide in red, navy and white with a line-style section navigation, and every section links to its sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, well-made national guidebook; practical first, honest about hard history.
+   IDEA: a London Underground line guide; each section is a station on one red line.
+   PICTURE: a drawn map of the four nations with the big cities as stations.
+   COLOUR and TYPE: Union red, deep navy, white; Archivo headings, Hanken Grotesk body.
+   LAYOUT: hero map band, sticky line nav, full-width bands that alternate white and pale. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1222);--alt:light-dark(#f3f5fa,#121a2e);--ink:light-dark(#141a2b,#e8ecf6);--mute:light-dark(#4b5570,#a9b3cc);--line:light-dark(#d9deea,#27324d);--red:light-dark(#c8102e,#ff5a6e);--navy:light-dark(#012169,#9db4ff);--card:light-dark(#ffffff,#16203a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,"Hanken Grotesk",sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--navy)}h3{font-size:20px;margin-top:1.2em}
+p{margin:0 0 1em;max-width:70ch}a{color:var(--red);text-underline-offset:2px}a:hover{text-decoration-thickness:2px}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}.band.alt{background:var(--alt)}.wrap{max-width:1180px;margin:0 auto}
+.lede{font-size:18px;color:var(--mute);max-width:65ch}.small{font-size:14px;color:var(--mute)}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}.card h3{margin-top:0}
+ul.tight{padding-left:1.1em;margin:.3em 0 1em}ul.tight li{margin:.25em 0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}th{font-family:Archivo,sans-serif;font-size:13.5px;color:var(--mute);font-weight:700}
+.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}.src{font-size:13.5px;color:var(--mute)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:clamp(28px,4vw,56px) max(5vw,16px) 0;position:relative;overflow:hidden}
+:root .hero{background:light-dark(#012169,#0a1838)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:end}
+.hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:800;color:#fff;margin-bottom:.35em}
+.hero h1 span{color:#ff6b7d}
+.hero p{color:#d8def0}.hero .by{font-size:14px;color:#b7c2e2;margin-top:1.2em}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin:22px 0 clamp(24px,4vw,48px);background:rgba(255,255,255,.14);border-radius:12px;overflow:hidden}
+.stats div{background:light-dark(#0b2a78,#12224a);padding:14px 16px}.stats b{display:block;font:800 clamp(22px,3vw,30px)/1.1 Archivo,sans-serif;color:#fff}.stats span{font-size:13.5px;color:#c9d2ec}
+.mapbox{background:light-dark(#dfe9f7,#16264b);border-radius:18px 18px 0 0;padding:10px 10px 0;align-self:stretch;display:flex}
+.mapbox svg{width:100%;height:auto;max-height:620px;display:block}
+.m-sea{fill:light-dark(#dfe9f7,#16264b)}.m-other{fill:light-dark(#c9d1de,#2a3658);stroke:light-dark(#fff,#16264b);stroke-width:.8}
+.m-n{stroke:#fff;stroke-width:1.1;stroke-linejoin:round}.eng{fill:#d9485f}.sco{fill:#2b4ea2}.wal{fill:#2f8f5b}.ni{fill:#7a6aa8}
+.m-lab{font:700 13px Archivo,sans-serif;fill:#fff;paint-order:stroke;stroke:rgba(0,0,0,.35);stroke-width:3px;text-anchor:middle}
+.m-sea-lab{font:italic 500 12px "Hanken Grotesk",sans-serif;fill:light-dark(#5b6b8c,#8ea0c8);text-anchor:middle}
+.m-city circle{fill:#fff;stroke:#141a2b;stroke-width:2}.m-city text{font:600 11.5px "Hanken Grotesk",sans-serif;fill:light-dark(#141a2b,#f2f4fa);paint-order:stroke;stroke:light-dark(#ffffffcc,#0c1222cc);stroke-width:3px}
+.m-cap circle{fill:#c8102e;stroke:#fff;stroke-width:2.2}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.mapbox{max-width:520px;margin:0 auto;width:100%}}
+</style>
+<header class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <h1>Living and working in the <span>United Kingdom</span></h1>
+   <p class="lede" style="color:#d8def0">A resource center for anyone thinking about a job, internship or new life in England, Scotland, Wales or Northern Ireland: visas and job tools, a short Welsh lesson, country facts, the yearly calendar, the history of empire and what it left behind, and advice from people who made the move.</p>
+   <div class="stats">
+    <div><b>69.5 million</b><span>people, mid-2025 (<a style="color:#fff" href="https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/latest">ONS</a>)</span></div>
+    <div><b>4 nations</b><span>one state, three devolved governments</span></div>
+    <div><b>244,376 km²</b><span>slightly smaller than Oregon (<a style="color:#fff" href="https://www.encyclopedia.com/education/encyclopedias-almanacs-transcripts-and-maps/united-kingdom">source</a>)</span></div>
+    <div><b>40.9 years</b><span>median age, mid-2025</span></div>
+   </div>
+   <p class="by">Prepared by Hrishi Kabra for EAPP 3520, Living and Working Abroad, Tulane University. Facts checked against official sources as of 9 December 2026.</p>
+  </div>
+  <div class="mapbox" aria-label="Map of the United Kingdom showing its four nations and major cities">
+   <svg viewBox="0 -18 470 650" role="img" aria-labelledby="mapt">
+    <title id="mapt">Map of the United Kingdom: England, Scotland, Wales and Northern Ireland, with Ireland and France for context</title>
+    <rect x="0" y="-18" width="470" height="650" class="m-sea"/>
+    <path class="m-other" d="M25.5,377.7L25.2,379.4L22.9,377.1L21.9,374.7L15.2,373L18.3,371L19.6,371.8L24.4,372.4L25.7,373.5ZM121.6,317.6L116.2,321L115.3,322.3L113.4,327.8L113.2,329.4L111.3,332.3L109.5,335.5L107.6,336.6L104.7,337.4L103.1,338.3L101.1,337.7L98.6,337.6L97.3,338.6L97.3,339.5L98,340.5L100.1,342.2L102.4,343.7L102.1,344.9L100.7,346.2L92.1,349L89.5,350.8L88.5,352.1L89.2,354.4L95.4,361.6L96.5,362.4L97.2,366.4L103,368.5L105.3,371.1L107.3,371.8L111.9,371.9L113.6,372.9L114.7,372.3L115.4,371L119.4,367.9L120.7,366.5L120.1,364.5L119.4,362.9L121.9,359.9L124.8,357.1L126.2,357.3L128.5,359.2L130.3,361.9L130.5,364L130.8,365.4L132.5,368.7L133.6,369.8L136.8,370.6L137.5,371.9L136.7,376.3L137.1,377.9L140.5,378.1L144.2,377.9L145.4,378.2L146.8,377.3L148.9,376.4L151.7,376.8L153.1,378.9L153.6,381L151.1,381.7L148.5,381.2L147.2,382.5L147,385.1L147.7,388.5L149.3,391L150.4,396.5L151.3,402.6L153,406.3L153.1,410.8L152.8,413L152.9,417L152.1,418.4L152.5,422.1L154.3,430L155,434.3L155.2,443.7L153.6,447.2L151.4,450.5L149.8,454.4L148.6,458.6L147.7,465.5L142.8,473.4L140.8,475.3L138.5,476.4L143.1,482.3L139,484.6L134.6,485.2L129.9,483.6L126.9,483.6L124.1,485.2L123,486.3L122.1,485.7L120.6,481L119,485.7L116.2,487.1L111.4,486.4L103.5,487.2L100.3,488.4L98.9,490.5L97.8,492.9L96.5,494.2L95,494.9L88.8,496.3L87.5,497L84.4,500.7L80.5,502.8L77.4,503.3L74.8,500.7L73.8,499.2L72.6,498.4L68.3,498.2L69.6,499.1L70.4,500.8L70.5,503.9L69.8,507L67.6,508.4L65.1,508.5L60.9,511.3L55.7,511.8L52.6,514.5L35,518L34,517.9L31.7,516.4L29.2,515.6L26.6,515.8L19.1,517.9L15.7,517L20.8,510.5L27.1,507.6L27.8,506.7L25.9,506.1L14.3,507.4L10.2,509.1L6.2,509.3L8.3,506.3L13.8,502.5L16.8,500.8L18.5,500.1L20.6,497.8L26.2,495.4L8.5,499.7L4.1,498.5L3.2,496.7L-0.4,497.1L-1.3,493L4.5,487.5L7.8,485.2L11.5,484.2L15.1,482.5L16.7,480.2L15.1,479.2L4.8,478.8L-0.1,477.7L0.4,475.8L1.5,473.7L7,470.6L9.8,470.3L12.2,470.9L14.5,472.1L16.3,473.5L22.2,473.4L20,470.8L20.1,465.9L18.4,464.1L21,462.1L23.8,461L28.7,456.9L30.4,456.3L39.3,456L49.1,454.4L58.9,451.9L54.2,449.6L52.1,447L47.9,451.6L45,453.3L37.4,453.6L35,452.8L31.8,451L30.7,451.5L29.6,452.6L24.3,454.5L19,454.6L25.5,450.7L34,443.9L36,441.6L38.8,437.7L38.3,435.7L36.8,434.5L43.1,426.4L45.3,425.1L48.9,425.1L51.6,424L52.8,424.1L53.8,423.7L56.4,421.3L53,419.3L49.4,418.2L38,418.1L36.5,417.7L35.2,416.8L34.4,415.6L34,412.6L33.2,411.9L30.7,411.6L28.1,412.3L26.3,412L24.7,410.6L27.8,407.8L24.3,406.8L20.7,407L17.8,405.8L17.9,403.9L19.4,402.2L17.9,400.3L17.7,398L19.7,397.1L21.7,397.6L26.1,396.4L31.5,396.1L27.1,394L25.4,392.5L25.5,390.3L26,388.5L31.6,385.9L37.4,385.1L37.2,383L37.8,380.9L32.1,379.7L26.4,380.7L27.4,376.5L29.1,372.8L29.6,370.4L29.6,367.6L26.9,368.5L27,364.7L26.1,362L22.1,363.4L22.5,360L23.9,357.7L26,356.9L28,357.5L31.7,357.8L35.4,356.4L40.6,356.4L48.8,357.7L54,363.3L55.6,362.6L58.1,359.5L59.2,359.3L67.6,361.4L72.8,363.7L74.2,363.2L73.8,359.6L72.1,357L74.7,353.9L77.6,351.9L79.6,351L84,349.9L85.9,348.8L87.5,344.7L89.7,341.4L78.9,342.4L69,337.5L70.9,334.7L73.1,333.2L76.9,332.2L77.4,330.8L79.4,329.6L82.7,326.6L81.9,322.2L82.8,319L85.1,317.1L86.1,314.2L87.2,312.1L91.7,311.7L96.2,310L97.7,310.3L102.8,310.2L104.5,311.1L104.4,307.5L107.5,307.2L108.7,308L109,310.6L110.4,312.3L110.6,315.2L109.5,317.3L107.8,318.8L109.2,320.7L106.7,323.6L109.2,322.4L112.9,319.6L112.9,317.1L112.5,314L111.7,311.1L112.3,308L114.4,306.2L119.6,305.6L117.7,301.9L119.6,301.7L121.6,302.6L124.4,305.5L127.3,307.8L130.5,309.7L127.2,313L123.2,315.1Z"/><path class="m-other" d="M793.8,984L794.2,992.7L795.5,995L797.3,996.5L798.4,998.3L803.8,1020.7L803.9,1022.5L800.2,1032.6L799.5,1035.4L801.3,1046.8L801,1050L799.6,1053.3L798,1063.6L795.8,1068.5L786.9,1064.5L781.8,1063L779.1,1061L777.3,1059.5L777.9,1057.1L779.6,1054.3L779.6,1052.4L774.3,1051.1L771.7,1050.1L771.3,1047.6L772.4,1043.5L771.1,1040.5L768.2,1041.1L765.9,1041L765.4,1039.4L766.7,1037L768.3,1033.9L767.7,1030.9L765,1030L762.2,1027.9L760.7,1024.7L762.1,1022.1L764.8,1020.2L762.1,1017.1L760.6,1017.2L759.4,1016.7L760,1014.9L761.9,1012.2L763.8,1004.5L767.6,1000.4L774.8,996.9L776.7,995.6L778.2,992.8L780,990.8L782.6,990.6L785.1,991.1L786.8,991.9L787.7,990.6L788.2,987.3L787,984.7L786,977.2L786.6,972.7L788.8,972.1L791.2,974L791.5,976.1L793.1,980.9ZM672.5,721.8L668.3,725.1L667.5,727.6L666.2,730.8L663.4,732.6L660.4,733.4L658,733.4L656.4,732.4L656.3,731.3L654.9,730.5L651.7,731L648.7,733.5L646.6,737.3L647.6,739.1L650.1,739.2L650.9,739.9L651,740.8L650.3,742.1L649.6,744.3L645.3,751L641,757.7L640.4,759.6L639,761.1L632.8,765.3L632.3,766.7L632.6,772.1L632.5,776.6L628.1,781.4L623.8,786.2L622.9,788.9L622.4,791.9L621.3,795.4L621.2,797.2L624.1,799.8L624.1,802.2L623.7,805.6L621.6,808.3L619.2,810L619.7,813.6L621.2,814L624.3,813.3L628.5,810L631,806.2L628.8,803.2L628.5,802.6L628.8,801.8L631.8,797.8L635.8,795.2L641.6,794L648.9,794.2L649.7,794.6L649.7,796.8L650.8,799.9L652.4,801.9L651.5,808.5L653.1,810.3L655.5,812.4L657.4,814.3L660,816L662.4,819.1L663.4,820.9L660.7,824.6L655.6,828.5L655.3,830.6L655.7,832.8L656.6,834.5L659.9,836.4L663.9,841.1L666.6,845.4L671.8,849.1L673.1,850.3L673,851.4L672.1,853.5L671.4,860L669.7,861.2L667.7,862L662.7,867.4L660.1,867.2L656.5,867.7L654.1,869.6L654.8,872.4L657.5,874.7L659.2,877.4L660.2,880.3L663.1,882.2L666.9,883L669,882.8L670.4,883.4L671.4,884.3L673.8,890.4L673.1,892.1L671.3,893.1L670.5,895.9L668.7,900.1L667.8,903.4L669.7,905.9L670.6,907.9L670.1,910.1L671.6,913.2L674.9,916L683.1,919.4L690.6,922.1L692.9,922.3L702,918.5L703.6,918.5L705.2,921.2L705.9,923L705.3,926L703.4,930.3L701,933.9L699.8,936.8L700.5,939.2L701.1,942.4L699,943.7L698.8,943.1L697.8,942.7L697,943.1L696.5,943.9L696.6,945.2L692,947.9L689,950.6L677.6,965.3L671.8,969.9L670.9,972.3L670.2,976.7L667.1,980.9L664.1,983L656.3,985.9L648.8,990.8L645,989.6L635.6,991L629.2,987.1L617.6,985.5L613.2,979.2L608,979.4L604.7,980L602.6,979.2L601.8,976.9L601.5,974.7L598.1,976.1L595.4,976.4L593.9,977.5L592.7,978.7L591.1,978.2L590.3,978.5L590.5,979.8L587.3,980.5L583.7,980.1L574,977.6L572.6,977.2L566,976.5L563.3,975.4L560.8,972.2L559.1,971.2L558.1,970.7L552.3,973L550.5,976L547.6,979.5L526.7,997.2L523.2,1004.1L519.3,1014.2L519.4,1018.7L522.7,1033L527.9,1040.1L528.7,1041.8L526.1,1042.1L521.8,1041.5L518.1,1040.6L514.8,1041.6L511.6,1043.4L508.8,1044.6L506.8,1045L505.5,1046.1L505,1047.9L505,1049.2L501.3,1049.2L492.7,1047.2L485.1,1046L480.8,1048.4L478.1,1050.5L476.1,1050.3L474.4,1048.4L473.3,1046.6L470.2,1045L463.4,1042.7L463.6,1041.4L464.7,1039.5L464.5,1038.4L463.2,1036.8L456.9,1035.4L454,1035.1L452.3,1036.5L451.1,1038.1L447.3,1032.7L444.8,1031.8L441.2,1031.8L436.9,1030.4L432.4,1028.4L421.7,1025.6L418.8,1025.3L417.6,1025.9L417,1028L416.9,1033.9L416.4,1034.6L411.5,1035L405.5,1034.5L402.7,1035L400.2,1035.2L397.8,1033.7L387.5,1036L385.7,1035.2L383.1,1032.6L380.2,1030.6L378,1029.6L376.1,1028.4L374.4,1028.3L371.8,1029.6L368.3,1030.3L365.3,1030.2L363.8,1030.4L357,1024.2L355.9,1022.4L352.6,1022L348.6,1022.1L338.1,1018.2L333.4,1016.1L332.6,1014.7L332.7,1013.7L331.9,1013.9L330.5,1015.9L329.7,1017.4L328.7,1017.7L327.3,1017.5L325.9,1016.7L325,1015.6L325.9,1013.6L327.4,1011L328,1008.1L327.8,1005.6L325.1,1004.1L321.3,1003.5L318.5,1003.3L314.8,1002L313.1,1001L311.3,998.2L311.2,996.2L318.1,994.2L324.2,986.8L329.4,960L332.9,928.4L335.8,922.4L339.6,920.6L336.4,916.4L334.5,918.6L333.7,921L332.7,922.2L334.3,893.3L335.7,882.7L338.1,871.6L343.9,875.8L348.8,880.1L351.3,883.9L354.8,896.7L357.3,899.3L360.9,901.9L359.4,899L356.9,896.8L352.6,879.8L350.1,875L346.3,871.1L334.3,862.8L333.2,861.2L332.5,857.9L336.4,857.9L339.8,859.5L339.3,857.6L338.3,855.7L336.6,848.8L334.8,832.6L334.9,829.9L334.3,826.5L330.5,825.8L327.6,825.7L324.4,824.5L308.4,815.2L302.9,805.5L297.3,798.3L295.9,795.1L296,791.9L298.7,785.1L296.2,780.8L293.7,780L291.6,777.9L293.5,774.4L295,772.1L298.2,771.4L302.4,772.1L306.3,774.1L309.4,774.6L300.2,769.3L285.4,771.3L282.2,770.6L279.5,769.4L278.4,765.4L280.5,763.6L282.4,760.2L280.2,757.9L277.4,757L273.1,757.1L269,757.8L267.9,756.4L270.4,752.7L268.3,751.3L265.5,752L261.4,752.8L257.5,751.6L253.8,747.3L251.4,747.4L249.7,747.9L247.2,746.2L244.6,745.8L242.7,746.3L240.3,743.9L225,738.9L218.5,738.2L212.4,740.3L209.1,739.4L206.7,736.2L204.7,730.9L195.1,726.6L197.1,724L201.6,723.5L206.9,721.7L208.8,719.4L204.8,716.5L201.8,715.8L200.6,714.8L199.4,712.2L201.2,711.2L202.4,711.8L206.1,712.2L212.3,711.7L210,709.2L207.6,708.6L206.5,707.9L201.5,707.5L199.2,708.3L194,707.9L193,705.2L192.5,702.8L194.2,697.7L201.6,693.2L219.7,688.5L227.4,689.4L232.8,688.5L239.2,685.4L242.1,682.7L251.2,681.1L259.9,684L267.9,695L271.8,698.7L281.1,692.2L295.1,692.2L298,695.8L299.2,692.7L301.7,689.1L303.8,690.7L304.8,692.9L319.6,692L321.9,691.3L317.9,688.8L314.5,682.6L313.4,659.7L309.2,653.4L304.4,643.3L302.2,637.3L302,635.2L302.6,632.2L308.3,632.2L312.6,632.9L320.9,630.5L324.9,631.9L324.8,636.6L326.2,642.6L327.6,645.4L329.8,648.6L336.6,648.2L343.9,649.9L353.1,649.8L366.6,652.7L372.3,650.5L377.6,646.2L388,643L388.8,641.5L382.8,642.4L377.1,640L376.2,637.2L376.7,634.6L378.7,628.7L394.2,618.7L405.5,615.4L417.1,609.6L422.7,604.1L426.2,597.1L427.4,595.6L429,594.2L427.3,591.9L426.6,566.3L427.4,561.6L429.4,557.7L432.7,554.6L437.7,551L456.6,545.3L459.3,543.3L460,546L461.6,549.4L462.8,551.2L462.1,553.7L462.9,555.8L465.9,559.2L469.4,562.5L472.5,564.4L473.3,564.1L475.4,563.3L478.9,560.7L481.9,559.7L483.8,561.3L484.8,562.2L487.1,566L488,570.1L489.2,573.4L490.9,574.7L496.8,574.6L501.2,575.4L502.5,576.5L504.7,583.9L505.6,584.9L506.6,583.9L507.5,582.6L509,582.2L511.6,582.5L514.9,582.3L518.5,582.8L523.7,586.6L523.7,588L523,590.6L522.9,592.6L523.8,593.3L525.2,595.2L525.2,597.6L524.1,599.4L523.8,600.8L523.9,601.7L524.4,602.4L525.4,603L532.6,603.1L539,601.5L542.9,598.7L543.3,596L544.1,593L546.3,590.4L547.9,589.4L549.5,590.2L548.1,600.6L550.2,602.9L551,606.7L552,610L554.3,609.7L557.2,610L559.4,611L562,612.8L565.5,614.2L568,614.6L569,616L571.1,617.6L574.6,621L577.6,623.1L578.9,623L581.3,621.7L584.9,620.6L587.9,620.3L589.4,622L592.4,622.5L593.5,623.1L594.8,624.2L596.8,624.5L599.1,623.7L600.5,621.7L602.7,620.6L605,620.6L606.4,621.4L609.1,622.5L610.5,622L613.4,622.4L616.6,624.8L618.2,627.4L618.7,628.9L620.2,630.4L626,637.1L627.6,637.3L629.1,635.9L629.9,634.2L631.4,633.6L634,634L635.8,634.6L637,637.7L637.6,638.3L638.6,637.4L640.5,637L643.7,637.3L647.8,635.8L651,633.9L652.7,633.7L656.1,637.1L659.5,638L666.7,638L674.5,638.6L677.7,639.6L679.9,639.9L680.9,644.9L680.4,645.7L674.4,656.9L671.8,660.9L671,666.3L671,674.3L669.9,682L667.6,689.6L667.2,695.1L668.7,698.4L668.9,704.1L668,711.9L668.5,717.7L670.5,721.3ZM333.6,850.1L332.3,855.3L329.5,850.7L325.8,846.6L324.9,842.9L324.9,841.9L329.2,844.5Z"/><path class="m-other" d="M212.6,373.3L205.6,380.4L202.9,379.1L200.5,379.7L199.9,379.5L201.3,376.9L203,370.8L205.9,368.5L209.6,362.3L212.4,360.6L213.4,360.8L214,361.4L215.2,368.6L213.3,371Z"/>
+    <path class="m-n eng" d="M271.9,520.9L271.6,520L271.5,513.1L272,510.6L270.9,509L268.4,507.2L265.9,504.7L263.3,503.8L261.6,504.2L259.6,502L257.7,499.2L256.2,495.5L256,493.9L256,492.4L256.6,490.1L256.7,488.7L258.1,486.6L260.3,484.5L260.9,483.6L261,482.5L260.9,481.1L259.4,479.6L255.2,477.4L252.9,475L252.6,474L252.9,472.9L254.6,471.7L257.5,470.8L259.8,469.6L260.5,468.1L260.1,467.1L256.5,467.3L256,466.3L259.1,460.4L260.4,458.2L260.5,456.5L255,453L254.8,451.9L256,449.2L258.6,445.8L260.7,444.6L266.2,446.4L268.5,446.9L269.7,445.9L269.5,444.6L267.9,443.1L265.9,441.7L262.5,434.7L262,433.5L262.2,432.5L262.6,431.1L260.8,429.1L258.1,427.3L256.6,426.9L254.3,419.2L257.8,417.3L262.8,424.3L264.7,425L268.6,424L267.1,422.8L265.3,422.8L263,421.7L261,419.5L257.8,412.4L258,408.2L260.1,403.8L262.5,399.8L260.5,399L258.9,397.4L258.5,393.4L259.1,389.8L263.4,386.7L264.6,381.9L265.2,376.7L264.4,374.3L260.2,374.6L258.2,375.6L256.3,377.2L254.4,377.1L249.2,371.3L246.3,366.9L241,357.5L240.3,352L244.6,340L251.2,332.4L258.8,329.7L257.3,329.2L258.7,326.2L260.3,324.4L262,323.8L265,320.6L270.6,315.6L274.9,308.8L277,306.9L279.2,306.2L281.3,305.2L285.9,301.3L286.2,300.3L284.5,296.1L282,290.9L282.2,290.3L283.5,289.7L286,287.3L290.7,280.9L291.7,280.5L297.8,288.2L301.2,291.2L303.6,293.9L305.2,298L308.3,311.6L311.9,324.9L316.5,339.3L318.6,343.3L321.3,346.1L334.6,352.2L337.6,354.2L342.9,360.3L348.1,366.7L352.9,371.7L358,375.6L355.7,377.9L354.2,381.3L355.6,385.8L357.8,390.1L362.2,397L366,404.5L364.7,403.4L363.3,402.8L361.4,403.1L359.5,402.8L356,400.5L352.7,397.7L346.2,399.2L342.6,398.8L339.4,398.9L345.4,400.4L351.9,400.3L366.9,412.6L372.1,419.9L375.5,429.9L373.7,434.5L370.7,437.6L368,441L365.4,444.9L373.8,450.1L375.5,449.9L377.3,449L378.9,447.1L381.6,442.3L383,440.6L388,439.7L392.3,439.9L396.5,440.6L400.2,440.1L407.8,441.6L411.7,443.2L421.7,450.6L424.1,454.8L425.4,460.4L426,466.7L424.7,472.5L423.2,477.8L422.5,484.6L421.9,487.1L420.8,489L416,494.6L412.8,497L411.3,496.2L409.7,496.4L409.6,497.7L411.4,500.3L411.7,503.5L408.8,506.1L405.7,507.3L400.5,506.3L393.5,511.2L398.8,513.2L400,515.6L398.9,520L395.8,522.1L392.2,523.2L388.5,523.6L385.5,524.8L382.6,527L386.3,525.7L388.9,526.5L390.7,530.1L392.2,531L399.6,532.2L404.1,531.9L412.7,530.5L416.9,530.3L418.4,530.9L418.6,533.9L418.4,541.3L417.4,542.9L406.2,549.8L404,554.3L403.5,556.9L396.7,556.9L393.7,559.8L388.2,561.9L384.1,564.1L380,566.8L376.6,567.7L361.6,565.4L352.7,566L340.6,569L337.4,568.6L332.7,566.3L327.8,564.8L322.3,564.2L317.5,562L320.5,566.3L314,570.7L311,571.6L307.8,571.5L301.3,572.8L295.3,572.3L296.2,575.3L297.9,577.9L296.6,579L295.2,579.3L283.7,577.5L282.1,577.9L280.7,579.7L276.5,578.8L272.4,575.7L268.1,573.7L263.6,572.7L260,573.1L245.2,577.9L242.2,582.7L240.7,589.6L238.5,595.7L235,600.4L230.8,600.9L226.9,597.6L219.5,593.9L217,591.4L216.2,591.3L215.3,592.1L212.4,593.2L209.3,593.2L204.6,594.1L196.4,596.8L193.1,598.7L185.9,604L184.4,605.5L181.6,610.9L177.7,611.8L174.2,608.1L170.1,606.7L165.7,607.8L163.1,609.6L161.9,608L162,604.8L165.3,601.2L173.8,598.7L181.4,591.6L185.1,587.2L186.6,584.7L188.4,583.2L190.7,582.6L192,579.9L202.4,569L203.3,566.4L203.9,561.8L204.8,557.4L213.1,554.8L217.2,545.5L218.3,544.8L229.7,543.3L238.1,543.5L246.5,545.4L250.8,545.6L255.1,545L258.5,542.5L264.3,533.4L267.5,529.4L271.2,525.8L274.6,521.7L280.2,514.1L276.4,516.7ZM330.5,573.6L327.5,575.7L326.6,578L325.9,579L323.9,579.6L321.9,579.7L314.1,575.2L312.4,575.4L314.1,573.2L318.8,571.4L321.4,569L327.6,571.1Z"/><path class="m-n sco" d="M291.7,280.5L290.7,280.9L286,287.3L283.5,289.7L282.2,290.3L282,290.9L284.5,296.1L286.2,300.3L285.9,301.3L281.3,305.2L279.2,306.2L277,306.9L274.9,308.8L270.6,315.6L265,320.6L262,323.8L260.3,324.4L258.7,326.2L257.3,329.2L245.7,329.1L241.9,330L238.3,333.1L236.3,334L234.1,334.4L232.2,335.9L230.3,338L228.3,339.4L224.4,339L222.5,339.4L221.2,338.1L220.1,336L218.6,335.5L216.9,336.1L213.4,338.8L209.8,340.4L205.5,338.5L199.9,335.1L198.8,336.3L197.5,339.3L196.6,344L192.7,339.8L189.5,334.1L188.4,330.6L188.5,326.7L190.4,325.3L192.3,326.7L195.6,317.6L201.8,305.7L204,302.2L205.5,297.6L205.3,294.6L204.1,292L198.8,286.1L199,281.4L199.8,276.1L201.3,272.9L201.9,272.4L209.1,272.6L206.3,270.9L200.9,266L201.1,264.3L202.5,259.8L201.9,260.3L200.6,262.3L198.2,267.2L196.8,268.3L192.8,269.4L192,271.8L191.4,272.4L189.4,272.7L188.7,274.9L188.3,275L187.8,272.6L187.9,268.5L188.8,264.8L190.4,261.9L196.3,255.4L193.5,257.3L186.9,263.3L183.6,267.3L182.7,268.6L182.3,269.7L182.3,271.1L183.5,278.3L183,281.5L176.7,303.2L175.6,305.3L174.6,306.4L173.6,306.7L170.9,306.1L169.7,304.5L169.8,302.6L170.5,299.8L173.2,289.6L174.3,286.7L175.8,284.1L179.2,279.6L179.2,279.3L177,280.1L176.1,279.8L175.5,278.8L176.4,264.9L178.3,260.4L179.2,253.8L180.9,248.2L182.8,244.1L184.3,238.8L186.3,236.5L187,232.9L189.3,229.1L191.2,225.1L190.2,225.5L178.9,235.7L176.1,237.5L172.3,236.9L169.4,235.6L167.3,233L166.4,228.1L163.7,227.8L161.3,226.9L161.4,226.3L164.6,223.8L169.5,223.1L174.3,219L170.3,216L170.7,215.1L174.4,212.9L179.2,204.9L180.4,197.5L178.4,193.9L177.7,191.5L173.5,188.8L172.9,185.5L173.5,183.7L175,181.9L177.1,180.6L180.5,179.4L177.5,177.9L176.5,176.1L175.7,173.7L175.7,172.2L177.5,166L178.5,163.4L180.4,160.2L188.3,160.6L189.2,159.2L190.1,159.2L194.1,160.6L193.6,159.2L187.2,151.1L186.7,149.6L188.7,145.4L188.9,143.5L188.7,141.5L189.3,139.9L191.4,139.3L197.7,139.6L199.3,138.9L198.6,136.8L197.3,134.1L197,131.8L197.4,129.8L197.6,125.8L198,124L199.5,121.4L200.8,120.7L202.3,120.2L205.8,121.2L207.1,122.3L208.5,124.9L209.6,124.7L214,122.1L215.3,121.7L217,124.9L224.4,122.5L234.2,121.5L240.2,119.9L246.4,119.4L252.2,117.5L258.4,118.4L258.6,119.5L258.3,121L256.7,125.2L257,129.9L256.6,131.3L255.9,133.1L253.6,136.4L247.6,141L236.4,151.7L229.8,157L228.9,159.5L228.3,163.1L232.3,163.9L233.8,165.1L232.8,166.9L226.9,173.1L225.1,178.8L229.6,178.7L233.3,177.6L240.7,174.2L247.6,171.6L251,171.5L257.4,173.6L258.9,173.7L261.6,172.7L264.4,172.5L283.2,173.1L288.4,171.8L291.9,173.2L294.8,176.8L297.7,183.6L297.6,184.7L296,187.9L293,191.8L290.4,197.2L289.7,200.1L289.2,203.3L288.4,206.2L283.2,220L278.1,227.7L275.8,233.1L272.9,237.4L270.1,240.1L267.1,241.9L258.5,243.9L256.1,245.3L253.2,247.6L250.1,248.8L253.7,248.7L257.2,247.3L263.6,246.9L271.1,251.4L270.4,255.1L267.4,258.1L260.6,258.5L254.3,265.1L251.4,267.1L248.4,268.1L244.6,267.7L237.7,265.9L234.7,264.1L237.4,267.1L240.5,268.7L258.4,272.4L259.5,272L265.2,268.2L272.8,268.1L287.4,275.1ZM273.3,84L269.9,84.1L271.6,80.7L273.6,79.8L277.4,80.2L276.8,81.7ZM315.5,9.4L314.8,10.1L311.9,4.3L313.8,-2.4L316.2,-2.3L316.7,-0.5L316.5,1.1L315.2,1.3L315.1,1.8L315.6,4.9L315.7,8.5ZM308,8.3L308.7,12.3L310.1,11.2L312.4,15.1L313.5,15L315.4,13.4L315.1,17.1L313.4,27.2L312.9,28.9L312.6,32L312.3,32.6L311.8,38.8L310.6,40.8L309.6,45.7L309.1,46.2L307.5,44.4L308.9,36.9L309.5,32.6L309,30.4L308,28.4L305.6,28.4L303.5,29.4L303,28.2L302.9,26.6L302.4,26.1L299.7,26.2L298.9,25.8L298.3,24.3L298.2,23.2L300.6,22.2L303,22.5L306.4,20.1L304,12.3L301.2,11.7L300.5,10.9L301.1,9.6L302.6,8.8L304.9,4.8L306.3,4.1L308.1,4.2ZM322.6,-8L322.6,-7.3L321.3,-2.4L321.4,-0.6L319,-0.7L318.6,-1.2L318.1,-4L318.3,-7L318.6,-7.8L319.3,-8.1L320.1,-7.5L321.2,-9.1L321.8,-9.1ZM255.1,109.2L253.4,110L251.7,109.9L249.1,106.6L248.1,104.1L248.3,102.5L249.4,102L251.9,102.8L253.2,105.6L253.4,107.4L253.7,108.1L255.3,108.8ZM262.1,112.2L261.8,112.4L260.7,111.3L258.9,107.6L261.7,106.8L263.1,107.3L262.6,108.9ZM258.3,95.7L257.9,97.1L260.2,97L263.4,98.3L265.4,98.4L267,99.9L266.1,102.7L265.2,103.5L264,103.7L260.2,100.9L255.1,102L254,101.7L253.4,100.9L253.1,99.9L253.1,98L252.8,97.4L251,99.2L250.2,99L249.7,98.1L249.5,96.3L249.7,93.6L250.8,89.8L252.7,89.1L255.4,89.5L258.5,91.7L259.4,93L259.4,94.1ZM268,86.6L265.4,88L264.4,86.9L264.1,83.2L261.1,81.6L259.6,80.6L258.5,78.7L258.8,78.2L260.7,77.4L264.1,80.8L265.4,83.5L267.9,84.3L268.2,84.7ZM146,233.2L144.2,233.4L144.1,232.6L147.4,228.8L149.5,228.3L150.2,228.7L148.6,230.9ZM191.5,300.3L187.4,300.2L185.9,299.6L184.2,298.2L182.5,290.2L183.3,287.5L184.1,286.1L185.1,285.1L187.2,284.7L189.3,286.3L190.1,287.7L191.7,293.1L191.9,297.7ZM171.7,248.2L158.9,250.8L154.5,250.3L154.2,248.7L155.1,247.7L158.8,246.9L160.6,239.3L155.3,235.5L155.1,234.5L155.6,232.8L156.2,232.1L159.6,230.5L161,230.2L162.1,230.4L164.3,232.6L166.8,237L170.2,237.9L172.5,239.8ZM159.5,271.4L160.3,278.8L161.2,283.4L161.2,285L160.1,287.1L154.6,289.8L152.9,289.7L152.9,289L154.2,286.1L153.3,282.7L154,280.2L153.5,279.7L152.4,280.1L148.4,283.9L147.1,284.2L147,283.4L148.2,280.2L148.4,277.9L149,276.6L150.1,275.3L151.4,274.4L152.4,274.3L153.4,275.4L156.6,272.8ZM164.3,278.3L163.6,278.9L161.9,278.6L161.4,277.7L161.1,276.2L161.2,273.6L162.3,271.8L166.5,269.2L164.7,268.1L164.7,267.4L165.8,265.1L170.4,261.6L171.7,261L172.8,261.2L170.3,267.6ZM163.6,131.8L159.3,141.6L157.8,141.8L156.3,144.2L152.1,146.8L155.7,147L156.6,148L156.6,150L155.8,151.1L150.9,155.4L147.6,157L143.9,161.6L142.2,161.6L140.3,164.5L138.8,165.8L138,165.7L137.1,165L135.1,161.9L139.2,159.2L139.6,157.6L142.4,156L142.2,155.4L138.1,152.8L136.6,151.1L136.8,150.2L138.9,148.5L138,148.2L137.4,147.1L136.2,146.7L135.9,145.7L135.8,143.3L136.3,140.8L137.6,139.7L138.2,138.6L138.7,138.2L140.5,139L142.3,141.1L144.6,140.4L147.2,141L147.3,140.5L145.6,135.4L146,134.4L147.1,133.3L153.3,130.1L161,124.5L162.8,123.7L163.3,124.5L163.9,127.6ZM157.4,211.9L156.5,212.6L155.3,212.4L154.2,211.4L152.8,208.6L156.3,206.9L157.6,208.1L158.1,209.4L158.1,210.7ZM163,181.1L162.9,183.6L162.2,186.6L162.7,189.8L162.8,192.1L164.1,192.8L164.8,193.9L170.6,195.3L176,195.2L177,196.2L177.1,197.7L176.2,199.3L173,202.1L169.1,206.8L167.9,207.7L166.7,207.7L165.9,207.3L165.7,198.7L161.6,199.6L158.4,199.3L156.7,198.2L155.6,196.1L153.3,190.8L146.2,188.4L144.3,185.5L143.8,183.7L144.1,182.8L145.7,180.8L147.6,181.6L148.8,181.2L149.5,180.3L149.5,179.5L148.7,177.7L148.6,177.1L156.1,175.1L156.9,171.5L158.5,171.3L160.3,172.6L162.6,176.5ZM130.9,169.2L134.2,172.6L131.1,177.8L126.9,177.5L121.2,173.2L121.2,172.4L121.8,171.3L122.7,170.4L123.7,170.3L125.1,171L127.2,170.1L128.8,170.5ZM127.6,201.6L126.3,201.9L124.6,201.5L123.6,200.5L122.7,196.9L122.7,194.8L123.4,190.8L123.6,186.1L127.1,186.2L128,186.9L127.7,201ZM121.9,209.9L119.1,210.5L118.1,210L118,209.2L118.7,207.3L120.9,206.7L122.3,207.9L122.5,208.9Z"/><path class="m-n wal" d="M256.6,426.9L258.1,427.3L260.8,429.1L262.6,431.1L262.2,432.5L262,433.5L262.5,434.7L265.9,441.7L267.9,443.1L269.5,444.6L269.7,445.9L268.5,446.9L266.2,446.4L260.7,444.6L258.6,445.8L256,449.2L254.8,451.9L255,453L260.5,456.5L260.4,458.2L259.1,460.4L256,466.3L256.5,467.3L260.1,467.1L260.5,468.1L259.8,469.6L257.5,470.8L254.6,471.7L252.9,472.9L252.6,474L252.9,475L255.2,477.4L259.4,479.6L260.9,481.1L261,482.5L260.9,483.6L260.3,484.5L258.1,486.6L256.7,488.7L256.6,490.1L256,492.4L256,493.9L256.2,495.5L257.7,499.2L259.6,502L261.6,504.2L263.3,503.8L265.9,504.7L268.4,507.2L270.9,509L272,510.6L271.5,513.1L271.6,520L271.9,520.9L269.2,523.3L260.8,525.8L257.1,528.2L250.7,533.8L249.5,534.3L239.8,532.9L232.7,525.6L228.2,522.5L226.3,522.2L224.3,523L220.2,523.9L215.9,523.6L218.1,520.3L221.1,518.5L214.5,517.1L212.7,516L210.7,513.7L205.5,513.1L203,513.7L198.8,516.7L192.1,519.8L184.3,515L182.8,513L183,509.1L181.9,506L179.8,504.8L182.7,500.9L186.1,498.4L193.6,496L205,490L211.3,487.4L217.2,483L219.7,480.2L221.5,476.4L223.2,471.7L225.8,467.9L223.4,467L222.4,464.1L222.7,461.1L223.8,458.6L222.9,455.3L221.2,451.9L221.4,449.2L221.9,446.4L217.4,446.5L213,447.3L209,449.2L205,451.8L201.6,452.3L201.7,450.1L203.2,447.4L207.2,443.7L211.5,440.5L213,438.2L214.2,435.4L216.3,433.1L221.8,429L232.2,424.3L233.8,424L237.8,424.6L241.8,423.9L245.3,422.2L248.8,421.9ZM219,423L220.4,424.1L224,424L222.8,426.4L218.7,429L216,431.5L212.7,433.7L211.2,431.1L209.4,431.2L206.7,426.3L206.3,419L210,417.2L215,417.5Z"/><path class="m-n ni" d="M151.7,376.8L148.9,376.4L146.8,377.3L145.4,378.2L144.2,377.9L140.5,378.1L137.1,377.9L136.7,376.3L137.5,371.9L136.8,370.6L133.6,369.8L132.5,368.7L130.8,365.4L130.5,364L130.3,361.9L128.5,359.2L126.2,357.3L124.8,357.1L121.9,359.9L119.4,362.9L120.1,364.5L120.7,366.5L119.4,367.9L115.4,371L114.7,372.3L113.6,372.9L111.9,371.9L107.3,371.8L105.3,371.1L103,368.5L97.2,366.4L96.5,362.4L95.4,361.6L89.2,354.4L88.5,352.1L89.5,350.8L92.1,349L100.7,346.2L102.1,344.9L102.4,343.7L100.1,342.2L98,340.5L97.3,339.5L97.3,338.6L98.6,337.6L101.1,337.7L103.1,338.3L104.7,337.4L107.6,336.6L109.5,335.5L111.3,332.3L113.2,329.4L113.4,327.8L115.3,322.3L116.2,321L121.6,317.6L122.8,319.7L125.3,320.3L127.7,318.6L130.8,312.9L132.7,312.7L134.8,313.3L138.9,312.7L146.4,310.4L149.6,310.5L154.2,312.2L157.6,312.3L160.5,316.6L161.8,323.2L165.4,329.9L170.2,335.8L170.3,339.2L168.4,341L164.5,343.2L164.4,345.7L167,344.5L169.2,344L174.3,344.8L176,347.4L177.2,351.2L177.7,354.3L177.1,357.6L175.8,356.5L174.5,353.4L172.9,352L171.1,351.2L171.8,355.3L171.3,360.8L172,361.4L174.5,361.6L172.7,367.2L169.2,368.6L165.2,369L164.2,370.9L163.4,373.5L161.2,377.2L158.3,379.3L155,378.7Z"/>
+    <text class="m-sea-lab" x="425" y="235">North Sea</text>
+    <text class="m-sea-lab" x="52" y="225">Atlantic</text><text class="m-sea-lab" x="52" y="240">Ocean</text>
+    <text class="m-lab" x="214" y="200">SCOTLAND</text>
+    <text class="m-lab" x="352" y="446">ENGLAND</text>
+    <text class="m-lab" x="226" y="484">WALES</text>
+    <text class="m-lab" x="92" y="292" style="fill:light-dark(#3d3366,#d6ccff);stroke:none">NORTHERN</text><text class="m-lab" x="92" y="307" style="fill:light-dark(#3d3366,#d6ccff);stroke:none">IRELAND</text>
+    <text class="m-sea-lab" x="80" y="440">Ireland</text>
+    <text class="m-sea-lab" x="420" y="600">France</text>
+    <g class="m-city m-cap"><circle cx="362.7" cy="525.5" r="5"/><text x="370.7" y="529.5" text-anchor="start">London</text></g>
+    <g class="m-city"><circle cx="298.8" cy="471" r="3.8"/><text x="305.8" y="483.0" text-anchor="start">Birmingham</text></g>
+    <g class="m-city"><circle cx="285.9" cy="414.1" r="3.8"/><text x="293.9" y="411.1" text-anchor="start">Manchester</text></g>
+    <g class="m-city"><circle cx="309.2" cy="395.4" r="3.8"/><text x="317.2" y="390.4" text-anchor="start">Leeds</text></g>
+    <g class="m-city"><circle cx="219.7" cy="277.1" r="3.8"/><text x="213.7" y="292.1" text-anchor="end">Glasgow</text></g>
+    <g class="m-city m-cap"><circle cx="254" cy="272.3" r="5"/><text x="262.0" y="272.3" text-anchor="start">Edinburgh</text></g>
+    <g class="m-city m-cap"><circle cx="253.6" cy="529" r="5"/><text x="245.6" y="535.0" text-anchor="end">Cardiff</text></g>
+    <g class="m-city m-cap"><circle cx="162.6" cy="348.1" r="5"/><text x="170.6" y="358.1" text-anchor="start">Belfast</text></g>
+    <g class="m-city"><circle cx="260.3" cy="418.4" r="3.8"/><text x="252.3" y="422.4" text-anchor="end">Liverpool</text></g>
+    <g class="m-city"><circle cx="274.8" cy="530.6" r="3.8"/><text x="281.8" y="544.6" text-anchor="start">Bristol</text></g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<style>
+.line{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.line .scroll{display:flex;gap:0;padding:10px max(5vw,16px);position:relative}
+.line a{flex:none;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 0;color:var(--ink);text-decoration:none;font:600 14px "Hanken Grotesk",sans-serif;min-height:44px;position:relative}
+.line a::before{content:"";width:14px;height:14px;border-radius:50%;border:3.5px solid var(--red);background:var(--bg);flex:none;position:relative;z-index:1}
+.line a::after{content:"";position:absolute;left:7px;right:-7px;top:50%;height:4px;margin-top:-2px;background:var(--red);z-index:0}
+.line a:last-child::after{display:none}
+.line a span{background:var(--bg);padding-right:6px;position:relative;z-index:1}
+.line a:hover span{color:var(--red)}
+@media(max-width:900px){.line{position:static}}
+</style>
+<nav class="line" aria-label="Sections">
+ <div class="scroll">
+  <a href="#work"><span>Work and visas</span></a>
+  <a href="#language"><span>Language corner</span></a>
+  <a href="#facts"><span>Country facts</span></a>
+  <a href="#competence"><span>Intercultural competence</span></a>
+  <a href="#calendar"><span>The year</span></a>
+  <a href="#empire"><span>Empire and decolonization</span></a>
+  <a href="#identity"><span>Identity and belonging</span></a>
+  <a href="#voices"><span>Voices</span></a>
+  <a href="#sources"><span>Sources</span></a>
+ </div>
+</nav>
+
+<style>
+.route td:first-child{font-weight:700;color:var(--navy);white-space:nowrap}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:99px;background:light-dark(#fde7ea,#3a1a24);color:var(--red);margin:2px 4px 2px 0;white-space:nowrap}
+.alert{border-left:4px solid var(--red);background:var(--card);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.lt{font:700 16px Archivo,"Hanken Grotesk",sans-serif;color:var(--navy);display:block;margin-bottom:4px}
+.links a{display:block;padding:7px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}.links a b{color:var(--red)}.links a span{display:block;font-size:13.5px;color:var(--mute)}
+</style>
+<section class="band" id="work">
+ <div class="wrap">
+  <h2>Work and visas: find a legal way in first, then the job</h2>
+  <p class="lede">Unless you hold a British or Irish passport, you need permission to work in the UK, and the route you qualify for shapes which jobs you can take. Most routes now come with higher salary floors, stricter English tests and a longer wait for permanent status, so plan early.</p>
+
+  <h3>Visa and program routes at a glance</h3>
+  <div class="scroll">
+  <table class="stack route">
+   <thead><tr><th>Route</th><th>Who it suits</th><th>Key facts (December 2026)</th><th>Official page</th></tr></thead>
+   <tbody>
+    <tr><td>Skilled Worker</td><td>Anyone with a job offer from a licensed UK sponsor</td><td>Pay must reach <b>£41,700 a year or the going rate for the job, whichever is higher</b> (<a href="https://www.grapelaw.com/blog/uk-immigration/skilled-worker-visa-salary-threshold">Grapelaw</a>); a lower £33,400 floor applies to new entrants under 26, recent graduates and some shortage roles (<a href="https://migaku.com/blog/language-fun/uk-skilled-worker-visa-2026-salary-sponsorship-and-steps">Migaku</a>). Since July 2025 the job must be at degree level (<a href="https://daniellecohenimmigration.com/skilled-worker-visa-salary-threshold-increase-what-employers-must-do-now/">Danielle Cohen Immigration</a>), and from 8 January 2026 English must be at B2 (<a href="https://www.fragomen.com/insights/united-kingdom-updates-to-immigration-rules-in-october-2025-statement-of-changes-significant-immigration-skills-charge-increase-expected.html">Fragomen</a>).</td><td><a href="https://www.gov.uk/skilled-worker-visa">gov.uk</a></td></tr>
+    <tr><td>Graduate</td><td>People who finish a UK bachelor's or master's</td><td>No job offer needed. Apply by 31 December 2026 for 2 years; from 1 January 2027 the grant drops to <b>18 months</b>. PhD graduates keep 3 years (<a href="https://www.gla.ac.uk/international/support/visasandimmigration/graduatevisainformation">University of Glasgow</a>).</td><td><a href="https://www.gov.uk/graduate-visa">gov.uk</a></td></tr>
+    <tr><td>High Potential Individual</td><td>Recent graduates of top-ranked universities abroad</td><td>Eligibility depends on the Home Office Global Universities List for your graduation year; the list was updated 1 November 2026 (<a href="https://www.gov.uk/government/publications/high-potential-individual-visa-global-universities-list/high-potential-individual-visa-global-universities-list-2026">gov.uk list</a>). The government has said it will widen the list toward the top 150 institutions (<a href="https://chambers.com/articles/immigration-revisions-to-salary-rules-and-to-global-universities-list">Chambers</a>).</td><td><a href="https://www.gov.uk/high-potential-individual-visa/eligibility">gov.uk</a></td></tr>
+    <tr><td>Youth Mobility Scheme</td><td>Ages 18 to 30 from partner countries (18 to 35 for Australia, Canada, New Zealand, South Korea)</td><td>Live and work for up to 2 years with no job offer; you need <b>£2,530</b> in savings (<a href="https://www.gov.uk/youth-mobility/eligibility">gov.uk</a>). Only nationals of listed partner countries qualify, so US citizens cannot use it (<a href="https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-youth-mobility-scheme-eligible-nationals">eligible nationals</a>).</td><td><a href="https://www.gov.uk/youth-mobility/eligibility">gov.uk</a></td></tr>
+    <tr><td>India Young Professionals Scheme</td><td>Indian citizens aged 18 to 30 with a degree</td><td>3,000 places a year by free ballot (February and July); the visa costs £340 (<a href="https://www.gov.uk/guidance/india-young-professionals-scheme-visa-ballot-system">gov.uk ballot guidance</a>).</td><td><a href="https://www.gov.uk/india-young-professionals-scheme-visa">gov.uk</a></td></tr>
+    <tr><td>Internship (Temporary Work, GAE)</td><td>Students and recent graduates of any nationality</td><td>A licensed exchange sponsor such as BUNAC/JENZA issues your sponsorship for a 1 to 12 month UK internship (<a href="https://bunac.org/intern-in-britain">BUNAC</a>). You usually find the placement yourself, often through a careers office (<a href="https://bunac.org/intern-in-britain-faqs">BUNAC FAQ</a>).</td><td><a href="https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-government-authorised-exchange-schemes">gov.uk</a></td></tr>
+    <tr><td>Global Talent</td><td>Leaders or emerging leaders in research, arts or digital tech</td><td>No job offer, no minimum salary, no language test; choose up to 5 years and change jobs freely (<a href="https://www.gov.uk/global-talent-digital-technology">gov.uk</a>).</td><td><a href="https://www.gov.uk/global-talent">gov.uk</a></td></tr>
+    <tr><td>Study first</td><td>US citizens with strong records</td><td>The Marshall Scholarship funds up to 3 years of graduate study at any UK university; 43 Americans won it for 2026 (<a href="https://www.gov.uk/government/news/usa-students-win-places-on-the-uks-prestigious-marshall-scholarship-programme">gov.uk</a>). A UK degree then opens the Graduate route.</td><td><a href="https://www.gov.uk/government/news/usa-students-win-places-on-the-uks-prestigious-marshall-scholarship-programme">gov.uk</a></td></tr>
+   </tbody>
+  </table>
+  </div>
+
+  <div class="grid g3" style="margin-top:22px">
+   <div class="card"><h3>Budget for the hidden costs</h3><p>Most visas also charge the Immigration Health Surcharge for NHS access: <b>£1,035 per year</b>, or £776 for students, Youth Mobility applicants and under-18s, paid upfront for the whole visa (<a href="https://www.davidsonmorris.com/immigration-health-surcharge/">DavidsonMorris</a>). Application fees rose again in April 2026 (<a href="https://migrationobservatory.ox.ac.uk/resources/commentaries/qa-immigration-fees-in-the-uk/">Migration Observatory</a>).</p></div>
+   <div class="card"><h3>Visiting first?</h3><p>Visitors who do not need a visa, including Americans and Europeans, must hold an Electronic Travel Authorisation before boarding; it covers stays of up to 6 months (<a href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta">gov.uk</a>). The fee rose to £20 on 8 April 2026 (<a href="https://travelsort.com/uk-electronic-travel-authorization-january-8">TravelSort</a>). A visit is not permission to work.</p></div>
+   <div class="card"><h3>Settling for good takes longer</h3><p>On 2 November 2026 the government confirmed that the standard wait for indefinite leave to remain will double from 5 to 10 years, with rule changes expected from December 2026 and rollout during 2027 (<a href="https://www.farrer.co.uk/news-and-insights/earned-settlement-what-will-the-changes-mean-for-you/">Farrer &amp; Co</a>). Earnings, English and contribution can shorten or lengthen it (<a href="https://chambers.com/articles/earned-settlement-what-the-government-s-new-plans-mean-for-migrants-and-employers">Chambers</a>).</p></div>
+  </div>
+
+  <h3>Job search tools</h3>
+  <div class="grid g3">
+   <div class="links card">
+    <b class="lt">Check the employer can sponsor you</b>
+    <a href="https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"><b>Register of Licensed Sponsors</b><span>The official Home Office list of employers allowed to sponsor visas, updated often</span></a>
+    <a href="https://updates.freemovement.org.uk/sponsors"><b>Free Movement sponsor look-up</b><span>Searchable version of the same register</span></a>
+    <a href="https://www.davidsonmorris.com/uk-sponsor-list/"><b>How the register works</b><span>Plain-English explainer from DavidsonMorris</span></a>
+   </div>
+   <div class="links card">
+    <b class="lt">General job boards</b>
+    <a href="https://findajob.dwp.gov.uk/"><b>Find a job (GOV.UK)</b><span>The government's free job board</span></a>
+    <a href="https://uk.indeed.com/"><b>Indeed UK</b><span>Filter for "visa sponsorship"</span></a>
+    <a href="https://www.reed.co.uk/"><b>Reed</b><span>Large UK recruitment site</span></a>
+    <a href="https://www.totaljobs.com/"><b>Totaljobs</b><span>Broad UK listings</span></a>
+   </div>
+   <div class="links card">
+    <b class="lt">Graduates, public sector and academia</b>
+    <a href="https://www.prospects.ac.uk/"><b>Prospects</b><span>Graduate jobs and career advice</span></a>
+    <a href="https://www.civilservicejobs.service.gov.uk/"><b>Civil Service Jobs</b><span>UK government roles</span></a>
+    <a href="https://www.jobs.nhs.uk/"><b>NHS Jobs</b><span>Health service roles, many sponsored</span></a>
+    <a href="https://www.jobs.ac.uk/"><b>jobs.ac.uk</b><span>University and research posts</span></a>
+   </div>
+  </div>
+  <div class="alert"><b>Tip from the rules:</b> search for the job and the sponsor at the same time. A dream offer from a company that is not on the register cannot become a Skilled Worker visa (<a href="https://visavault.co.uk/sponsor-checker">VisaVault</a>).</div>
+ </div>
+</section>
+
+<style>
+.phr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.phr div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.phr b{display:block;font:700 19px Archivo,sans-serif;color:var(--navy)}.phr i{display:block;color:var(--red);font-style:normal;font-weight:600;font-size:14px}.phr span{font-size:14.5px;color:var(--mute)}
+.sounds td:first-child{font:800 18px Archivo,sans-serif;color:var(--red);white-space:nowrap}
+.dialog{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.dialog p{margin:.4em 0}.dialog b{color:var(--navy)}
+.quiz{background:var(--card);border:2px solid var(--navy);border-radius:14px;padding:18px 20px}
+.quiz .q{font-weight:700;margin-bottom:10px}.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.quiz button:hover{border-color:var(--navy)}.quiz button.ok{background:#1f7a4d;color:#fff;border-color:#1f7a4d}.quiz button.no{background:var(--red);color:#fff;border-color:var(--red)}
+.quiz .fb{min-height:1.6em;margin-top:10px;font-weight:600}.quiz .nav{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:10px;flex-wrap:wrap}
+.quiz .nav button{border-radius:10px;background:var(--navy);color:#fff;border-color:var(--navy)}:root .quiz .nav button{color:light-dark(#fff,#0c1222)}
+.uk-us td:nth-child(2),.uk-us td:nth-child(3){font-weight:600}
+</style>
+<section class="band alt" id="language">
+ <div class="wrap">
+  <h2>Language corner: English, plus a little Cymraeg</h2>
+  <p class="lede">English is the everyday language almost everywhere, but the UK also has living Celtic languages. Welsh is the strongest: 17.8% of people in Wales, about 538,000, could speak it in the 2021 Census (<a href="https://ar.wal.unesco.org/node/73567">UNESCO WAL</a>), and Wales aims for a million speakers by 2050 (<a href="https://www.gov.wales/two-years-free-welsh-lessons-over-2000-young-people-and-school-staff-take-their-welsh-learning">Welsh Government</a>). Signs, schools and public services are bilingual, so a few words go a long way.</p>
+
+  <div class="grid g2">
+   <div>
+    <h3>Mini lesson 1: say hello in Welsh</h3>
+    <div class="phr">
+     <div><b>Shwmae!</b><i>shoo-MY</i><span>Hi! (common in south Wales)</span></div>
+     <div><b>Bore da</b><i>BOR-eh dah</i><span>Good morning</span></div>
+     <div><b>Prynhawn da</b><i>prin-HOWN dah</i><span>Good afternoon</span></div>
+     <div><b>Nos da</b><i>nohs dah</i><span>Good night</span></div>
+     <div><b>Diolch</b><i>DEE-olkh</i><span>Thank you</span></div>
+     <div><b>Os gwelwch yn dda</b><i>ohs GWEL-ookh un tha</i><span>Please</span></div>
+     <div><b>Croeso</b><i>KROY-soh</i><span>Welcome</span></div>
+     <div><b>Da iawn</b><i>dah YOWN</i><span>Very good</span></div>
+     <div><b>Iechyd da!</b><i>YEH-khid dah</i><span>Cheers! (good health)</span></div>
+     <div><b>Hwyl!</b><i>HOO-il</i><span>Bye! (also means fun)</span></div>
+    </div>
+   </div>
+   <div>
+    <h3>Mini lesson 2: five sounds that unlock Welsh spelling</h3>
+    <table class="sounds">
+     <tbody>
+      <tr><td>ll</td><td>Put your tongue where you say "l", then blow air past both sides. Try <b>Llandudno</b>.</td></tr>
+      <tr><td>dd</td><td>The "th" in <i>this</i>. <b>Dydd da</b> (good day) sounds like "deeth dah".</td></tr>
+      <tr><td>f / ff</td><td>A single <b>f</b> is "v"; double <b>ff</b> is "f". <b>Afon</b> (river) is "AV-on".</td></tr>
+      <tr><td>ch</td><td>The throaty sound in Scottish "loch", as in <b>diolch</b>.</td></tr>
+      <tr><td>w / y</td><td>Both can be vowels: <b>w</b> is often "oo", <b>y</b> is often "uh" or "i". <b>Cymru</b> (Wales) is "KUM-ree".</td></tr>
+     </tbody>
+    </table>
+    <h3>Mini dialogue</h3>
+    <div class="dialog">
+     <p><b>Ana:</b> Shwmae! Sut wyt ti? <span class="small">(Hi! How are you?)</span></p>
+     <p><b>Sam:</b> Da iawn, diolch. <span class="small">(Very good, thanks.)</span></p>
+     <p><b>Ana:</b> Croeso i Gymru! <span class="small">(Welcome to Wales!)</span></p>
+     <p class="small" style="margin-top:.8em">Notice <b>Cymru</b> became <b>Gymru</b> after "i" (to). Welsh changes the first letter of some words after certain little words. This is called <b>mutation</b>, and it is why you will see the same place spelled two ways on signs.</p>
+    </div>
+   </div>
+  </div>
+
+  <h3>Check yourself</h3>
+  <div class="quiz" id="quiz" aria-live="polite">
+   <div class="q" id="qq"></div><div class="opts" id="qo"></div><div class="fb" id="qf"></div>
+   <div class="nav"><span class="small" id="qs"></span><button type="button" id="qn">Next question</button></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:26px">
+   <div>
+    <h3>British English survival kit</h3>
+    <p>Native English speakers still get caught out. American Andrew Samtoy says he wishes he had expected that words, names for everyday items and pronunciation would all differ (<a href="https://www.aol.com/news/moved-us-uk-10-years-145943621.html">Business Insider via AOL</a>).</p>
+    <table class="uk-us stack">
+     <thead><tr><th>You might say (US)</th><th>In the UK</th><th>Watch out</th></tr></thead>
+     <tbody>
+      <tr><td>apartment</td><td>flat</td><td></td></tr>
+      <tr><td>line (to wait in)</td><td>queue</td><td>Jumping it is a real social offence</td></tr>
+      <tr><td>pants</td><td>trousers</td><td>"Pants" means underwear</td></tr>
+      <tr><td>fries / chips</td><td>chips / crisps</td><td></td></tr>
+      <tr><td>résumé</td><td>CV</td><td>Usually 2 pages, no photo</td></tr>
+      <tr><td>college</td><td>uni</td><td>"College" often means ages 16 to 18</td></tr>
+      <tr><td>soccer</td><td>football</td><td></td></tr>
+      <tr><td>"thanks" / "bye"</td><td>"cheers"</td><td>Used for both</td></tr>
+      <tr><td>"How are you?"</td><td>"You alright?"</td><td>A greeting, not a worried question</td></tr>
+     </tbody>
+    </table>
+   </div>
+   <div>
+    <h3>Keep learning</h3>
+    <div class="links">
+     <a href="https://learnwelsh.cymru/learning/learn-welsh-courses/"><b>Learn Welsh (National Centre for Learning Welsh)</b><span>Official courses: in person, virtual or blended</span></a>
+     <a href="https://learnwelsh.cymru/work-welsh/online-courses/"><b>Free online Welsh taster courses</b><span>Short courses with everyday words and phrases, open to everyone</span></a>
+     <a href="https://www.saysomethingin.com/"><b>SaySomethingIn Welsh</b><span>Audio-first course used in Welsh Government pilots for 16 to 18 year olds</span></a>
+     <a href="https://www.duolingo.com/"><b>Duolingo</b><span>Free courses in Welsh and Scottish Gaelic</span></a>
+     <a href="https://learngaelic.scot/"><b>LearnGaelic</b><span>Scottish Gaelic lessons and dictionary</span></a>
+     <a href="https://www.bbc.co.uk/learningenglish"><b>BBC Learning English</b><span>British English pronunciation and idioms</span></a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.bars .row{display:grid;grid-template-columns:140px minmax(0,1fr) 110px;gap:10px;align-items:center;margin:8px 0;font-size:15px}
+.bars .bar{height:22px;border-radius:6px;background:var(--alt);overflow:hidden}.bars .bar i{display:block;height:100%;border-radius:6px}
+.bars .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+@media(max-width:520px){.bars .row{grid-template-columns:96px minmax(0,1fr) 84px;font-size:13.5px}}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0}.kv dt{font-weight:700;color:var(--navy)}.kv dd{margin:0}
+</style>
+<section class="band" id="facts">
+ <div class="wrap">
+  <h2>Country facts: one state, four nations</h2>
+  <p class="lede">The United Kingdom of Great Britain and Northern Ireland joins England, Scotland and Wales on the island of Great Britain with Northern Ireland in the north-east of the island of Ireland. People often identify first as English, Scottish, Welsh or Northern Irish (or Irish), and only sometimes as "British".</p>
+  <div class="grid g2">
+   <div>
+    <h3>Population by nation, mid-2025</h3>
+    <div class="bars" id="popbars"></div>
+    <p class="src">Source: <a href="https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/latest">ONS, mid-2025 estimates</a> (published 1 October 2026). The UK grew by just 0.3% in the year, its slowest rise since 2020, and net international migration fell to about 222,900 (<a href="https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/?page=1">ONS</a>).</p>
+    <h3>Geography</h3>
+    <dl class="kv">
+     <dt>Area</dt><dd>244,376 km²; England is just over half of it</dd>
+     <dt>Highest point</dt><dd>Ben Nevis, Scotland, 1,345 m</dd>
+     <dt>Longest river</dt><dd>Severn, 354 km, through Wales and England</dd>
+     <dt>Largest lake</dt><dd>Lough Neagh, Northern Ireland</dd>
+     <dt>Land border</dt><dd>499 km, with the Republic of Ireland only</dd>
+     <dt>Capitals</dt><dd>London (UK and England), Edinburgh, Cardiff, Belfast</dd>
+    </dl>
+    <p class="src">Source: <a href="https://en.wikipedia.org/wiki/Geography_of_the_United_Kingdom">Geography of the United Kingdom</a> (citing ONS area data).</p>
+    <h3>Languages spoken</h3>
+    <ul class="tight">
+     <li><b>English</b> everywhere; the default for work and government.</li>
+     <li><b>Welsh</b> (Cymraeg), official in Wales; <b>Scottish Gaelic</b> and <b>Scots</b> in Scotland; <b>Irish</b> and <b>Ulster Scots</b> in Northern Ireland; a small revived <b>Cornish</b> community; and <b>British Sign Language</b> (<a href="https://Www.Wikipedia.org/wiki/Languages_of_United_Kingdom">overview</a>).</li>
+     <li>Widely spoken community languages include Polish, Punjabi, Urdu, Bengali, Gujarati and Arabic (<a href="https://Www.Wikipedia.org/wiki/Languages_of_United_Kingdom">overview</a>).</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Largest cities</h3>
+    <div class="scroll">
+    <table>
+     <thead><tr><th>City</th><th>Nation</th><th class="num">Population</th></tr></thead>
+     <tbody>
+      <tr><td>London</td><td>England</td><td class="num">9.07 million</td></tr>
+      <tr><td>Birmingham</td><td>England</td><td class="num">1,176,960</td></tr>
+      <tr><td>Leeds</td><td>England</td><td class="num">840,550</td></tr>
+      <tr><td>Glasgow</td><td>Scotland</td><td class="num">654,330</td></tr>
+      <tr><td>Manchester</td><td>England</td><td class="num">588,256</td></tr>
+      <tr><td>Sheffield</td><td>England</td><td class="num">579,517</td></tr>
+      <tr><td>Edinburgh</td><td>Scotland</td><td class="num">512,700</td></tr>
+      <tr><td>Cardiff</td><td>Wales</td><td class="num">about 384,000</td></tr>
+      <tr><td>Belfast</td><td>N. Ireland</td><td class="num">about 352,000</td></tr>
+     </tbody>
+    </table>
+    </div>
+    <p class="src">Council-area counts, which is why Leeds outranks Manchester. Sources: Birmingham to Sheffield, ONS mid-2025 via <a href="https://www.thestar.co.uk/news/politics/sheffield-uks-big-cities-9254224">The Star</a>; London mid-2024 via <a href="https://www.citypopulation.de/en/uk/cities/england/?cityid=7146">City Population</a>; Edinburgh via <a href="https://www.ciphr.com/infographics/biggest-cities-in-the-uk-by-population">Ciphr</a>; Cardiff and Belfast via <a href="https://statista.com/statistics/294729/population-united-kingdom-uk-by-country">Statista</a>.</p>
+
+    <h3>Who governs</h3>
+    <ul class="tight">
+     <li>A constitutional monarchy under King Charles III, with a Westminster parliament.</li>
+     <li>Prime Minister <b>Andy Burnham</b> (Labour) took office on 20 July 2026 after Keir Starmer resigned (<a href="https://www.opb.org/article/2026/07/20/andy-burnham-succeeds-keir-starmer-as-the-u-k-s-7th-prime-minister-in-10-years/">NPR via OPB</a>).</li>
+     <li>Scotland, Wales and Northern Ireland have their own devolved governments, so health, schools and some laws differ by nation.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.flow{width:100%;height:auto;display:block;max-width:980px;margin:6px auto 4px}
+.flow .bx{fill:var(--card);stroke:var(--navy);stroke-width:2}.flow .hd{font:800 15px Archivo,sans-serif;fill:var(--navy)}.flow .tx{font:500 12.5px "Hanken Grotesk",sans-serif;fill:var(--ink)}
+.flow .ar{stroke:var(--red);stroke-width:3;fill:none;marker-end:url(#ah)}.flow .out{fill:light-dark(#012169,#9db4ff)}.flow .ot{fill:light-dark(#fff,#0c1222)}
+.say td:first-child{font-weight:700;color:var(--navy)}
+.hof .row{display:grid;grid-template-columns:150px minmax(0,1fr) 40px;gap:10px;align-items:center;margin:6px 0;font-size:14.5px}
+.hof .bar{height:16px;background:var(--alt);border-radius:5px;overflow:hidden}.hof .bar i{display:block;height:100%}
+.flowlist{display:none}
+@media(max-width:640px){.flow{display:none}.flowlist{display:block}}
+</style>
+<section class="band alt" id="competence">
+ <div class="wrap">
+  <h2>What intercultural competence looks like in the UK</h2>
+  <p class="lede">Intercultural competence is usually described as the attitudes, knowledge and skills that let you communicate effectively and appropriately across cultures. In the UK the biggest trap is assuming a shared language means a shared culture. Much of what matters lives in what people leave unsaid.</p>
+
+  <svg class="flow" viewBox="0 0 980 250" role="img" aria-label="Diagram: attitudes lead to knowledge and skills, which lead to an internal shift and then effective behaviour in the UK">
+   <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c8102e"/></marker></defs>
+   <rect class="bx" x="10" y="70" width="200" height="110" rx="12"/>
+   <text class="hd" x="110" y="100" text-anchor="middle">Attitudes</text>
+   <text class="tx" x="110" y="124" text-anchor="middle">Curiosity about four</text><text class="tx" x="110" y="141" text-anchor="middle">nations, patience with</text><text class="tx" x="110" y="158" text-anchor="middle">understatement</text>
+   <rect class="bx" x="270" y="10" width="220" height="100" rx="12"/>
+   <text class="hd" x="380" y="40" text-anchor="middle">Knowledge</text>
+   <text class="tx" x="380" y="64" text-anchor="middle">History, class, devolution,</text><text class="tx" x="380" y="81" text-anchor="middle">NHS and workplace norms</text>
+   <rect class="bx" x="270" y="140" width="220" height="100" rx="12"/>
+   <text class="hd" x="380" y="170" text-anchor="middle">Skills</text>
+   <text class="tx" x="380" y="194" text-anchor="middle">Decoding indirect speech,</text><text class="tx" x="380" y="211" text-anchor="middle">small talk, self-mockery</text>
+   <rect class="bx" x="550" y="70" width="190" height="110" rx="12"/>
+   <text class="hd" x="645" y="100" text-anchor="middle">Internal shift</text>
+   <text class="tx" x="645" y="124" text-anchor="middle">Reading a "maybe" as</text><text class="tx" x="645" y="141" text-anchor="middle">a "no" without feeling</text><text class="tx" x="645" y="158" text-anchor="middle">brushed off</text>
+   <rect class="out" x="790" y="70" width="180" height="110" rx="12"/>
+   <text class="hd ot" x="880" y="100" text-anchor="middle">Outcome</text>
+   <text class="tx ot" x="880" y="124" text-anchor="middle">Colleagues trust you;</text><text class="tx ot" x="880" y="141" text-anchor="middle">you build a life,</text><text class="tx ot" x="880" y="158" text-anchor="middle">not just a visa</text>
+   <path class="ar" d="M212 115 L266 70"/><path class="ar" d="M212 135 L266 180"/>
+   <path class="ar" d="M492 60 L546 110"/><path class="ar" d="M492 190 L546 140"/><path class="ar" d="M742 125 L786 125"/>
+  </svg>
+  <ol class="flowlist tight"><li><b>Attitudes:</b> curiosity about four nations, patience with understatement.</li><li><b>Knowledge and skills:</b> history, class, devolution and workplace norms; decoding indirect speech, small talk, self-mockery.</li><li><b>Internal shift:</b> reading a "maybe" as a "no" without feeling brushed off.</li><li><b>Outcome:</b> colleagues trust you and you build a life, not just a visa.</li></ol>
+  <p class="src" style="text-align:center">Structure follows the attitudes, knowledge and skills framing used in this course; UK examples are my own synthesis of the sources on this page.</p>
+
+  <div class="grid g3" style="margin-top:18px">
+   <div class="card"><h3>Attitudes</h3><ul class="tight">
+    <li><b>Respect the four nations.</b> Calling a Scot or a Welsh person "English" is a fast way to offend. Scotland and Wales now have pro-independence or nationalist-led politics (see <a href="#empire">empire</a>).</li>
+    <li><b>Comfort with ambiguity.</b> British culture scores low on uncertainty avoidance (35 vs 46 for the US) and very high on individualism (89) (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8994447/table/tbl0005">Hofstede data</a>).</li>
+    <li><b>Humility about "the same language".</b> Assume you will misread people at first.</li>
+   </ul></div>
+   <div class="card"><h3>Knowledge</h3><ul class="tight">
+    <li><b>Work culture:</b> Indian-trained professionals often describe a flatter, team-based workplace with little hierarchy (<a href="https://rcgp.org.uk/blog/experiences-from-the-past">RCGP</a>), with strong self-accountability expected (<a href="https://www.business-school.ed.ac.uk/collaborate/dissertation-executive-summaries/exploring-the-reasons-for-culture-shock-faced-by-indian-expatriates-in-the-uk">University of Edinburgh study</a>).</li>
+    <li><b>Social life:</b> pubs are community hubs, not rough bars (<a href="https://abc17news.com/?p=1224020">CNN</a>), and you are not expected to tip at the bar (<a href="https://www.westernunion.com/blog/en/moving-to-london/">Western Union</a>).</li>
+    <li><b>Conversation:</b> Britons debate politics and religion more readily, without heated arguing, but talk less about personal topics such as dieting or work (<a href="https://abc17news.com/?p=1224020">CNN</a>).</li>
+   </ul></div>
+   <div class="card"><h3>Skills</h3><ul class="tight">
+    <li><b>Decode understatement</b> (table below). This is pragmatics: meaning comes from context, not the dictionary.</li>
+    <li><b>Take and give teasing.</b> Humour is dry and self-deprecating, and laughing at yourself helps you fit in (<a href="https://abc17news.com/?p=1224020">CNN</a>).</li>
+    <li><b>Hear filler words as filler.</b> A sentence ending in "yeah?" is usually not asking you to agree (<a href="https://abc17news.com/?p=1224020">CNN</a>).</li>
+   </ul></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:22px">
+   <div>
+    <h3>Decoding polite British English</h3>
+    <table class="say stack">
+     <thead><tr><th>What you hear</th><th>What it often means</th></tr></thead>
+     <tbody>
+      <tr><td>"That's an interesting idea."</td><td>I have doubts. Let's not.</td></tr>
+      <tr><td>"I'll bear it in mind."</td><td>Probably not happening.</td></tr>
+      <tr><td>"With the greatest respect..."</td><td>I think you are wrong.</td></tr>
+      <tr><td>"Not bad at all."</td><td>Genuinely good.</td></tr>
+      <tr><td>"Could you possibly...?"</td><td>Please do this; it is an instruction.</td></tr>
+      <tr><td>"Sorry!"</td><td>Excuse me, pardon, or "you bumped into me".</td></tr>
+     </tbody>
+    </table>
+    <p class="src">Rules of thumb, not laws: tone, region and relationship all change the meaning. Expat Amanda says that telling real interest from politeness was one of her hardest adjustments (<a href="https://www.expatfocus.com/united-kingdom/expat-experiences/amanda-london-3133">Expat Focus</a>).</p>
+   </div>
+   <div>
+    <h3>Two culture scores, UK vs US</h3>
+    <div class="hof" id="hof"></div>
+    <p class="src">Hofstede scores, 0 to 100 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8994447/table/tbl0005">table via Hofstede Insights</a>). The scores are national averages and say nothing certain about any one person.</p>
+    <h3>Thriving checklist</h3>
+    <ul class="tight">
+     <li>Register with a GP (family doctor) as soon as you have an address.</li>
+     <li>Join something local: a club, faith group, volunteer team or five-a-side football. London is so global that nobody cares that you are not from there (<a href="https://madeinshoreditch.co.uk/?p=76777">Made in Shoreditch</a>).</li>
+     <li>Buy your round at the pub, or say early that you will sit this one out.</li>
+     <li>Talk about the weather. It is the safe opening move almost everywhere.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.months{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.mo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;border-top:5px solid var(--red)}
+.mo h3{margin:0 0 6px;font-size:18px;color:var(--red)}.mo p{margin:.35em 0;font-size:15px}.mo b{color:var(--navy)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.tabs button{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:light-dark(#fff,#0c1222)}
+.bh{columns:2 240px;padding-left:1.1em;margin:0}.bh li{margin:.25em 0;break-inside:avoid}.bh time{font-weight:700;white-space:nowrap}
+</style>
+<section class="band" id="calendar">
+ <div class="wrap">
+  <h2>The year in the UK, and why each date matters</h2>
+  <p class="lede">The calendar mixes Christian holidays, national saints' days, memorials of war and rebellion, and newer festivals created by migrant communities. Which ones are public holidays depends on the nation you live in.</p>
+  <div class="months">
+   <div class="mo"><h3>January</h3><p><b>Burns Night, 25 Jan.</b> Scots honour the poet Robert Burns with haggis, whisky and his poems. It is a confident celebration of Scottish culture inside the UK.</p></div>
+   <div class="mo"><h3>March</h3><p><b>St David's Day, 1 Mar.</b> Wales's patron saint; daffodils, leeks and children in traditional dress. <b>St Patrick's Day, 17 Mar,</b> is a public holiday only in Northern Ireland, which shows how identity differs by nation.</p></div>
+   <div class="mo"><h3>March to April</h3><p><b>Easter.</b> In 2027 Good Friday is 26 March. Easter Monday is a holiday in England, Wales and Northern Ireland but not Scotland. Eid al-Fitr, ending Ramadan, is also widely celebrated in cities with large Muslim communities.</p></div>
+   <div class="mo"><h3>May</h3><p><b>Two bank holiday Mondays</b> (3 and 31 May 2027) start the season of long weekends, garden barbecues and village fairs.</p></div>
+   <div class="mo"><h3>June</h3><p><b>Windrush Day, 22 June,</b> marks the 1948 arrival of Caribbean migrants on the Empire Windrush and honours their role in rebuilding Britain. June also brings Pride in London, Glastonbury and Wimbledon.</p></div>
+   <div class="mo"><h3>July</h3><p><b>The Twelfth, 12 July</b> (a Northern Ireland bank holiday in 2027 (<a href="https://privycouncil.independent.gov.uk/wp-content/uploads/2026/07/2026-07-08-Proclamation-England-Wales-and-Northern-Ireland-Bank-Holiday.pdf">Privy Council</a>)). Orange Order parades mark the Battle of the Boyne in 1690. For unionists it is heritage; for many nationalists it is a reminder of division, so be thoughtful about where you go.</p></div>
+   <div class="mo"><h3>August</h3><p><b>Edinburgh Festival Fringe,</b> the world's biggest arts festival. <b>Notting Hill Carnival</b> on the bank holiday weekend celebrates Caribbean culture and grew out of community resistance to racism in the 1950s and 60s.</p></div>
+   <div class="mo"><h3>October</h3><p><b>Black History Month</b> runs all October in the UK. <b>Diwali</b> (October or November) fills Leicester and other cities with lights; British Indian communities make it one of the most visible festivals of the year.</p></div>
+   <div class="mo"><h3>November</h3><p><b>Bonfire Night, 5 Nov,</b> recalls the failed 1605 Gunpowder Plot to blow up Parliament, with fireworks and bonfires. <b>Remembrance Sunday</b> (second Sunday) and the two-minute silence at 11am on 11 November honour war dead; expect to see red poppies everywhere. <b>St Andrew's Day, 30 Nov,</b> is a Scottish bank holiday.</p></div>
+   <div class="mo"><h3>December</h3><p><b>Christmas and Boxing Day</b> shut down almost everything; in 2027 the bank holidays move to 27 and 28 December. <b>Hogmanay</b> (31 Dec) is Scotland's huge New Year, with 2 January also a holiday there.</p></div>
+  </div>
+
+  <h3>2027 bank holidays (public holidays)</h3>
+  <div class="tabs" role="tablist" id="bhtabs">
+   <button role="tab" aria-selected="true" data-k="ew">England and Wales (8)</button>
+   <button role="tab" aria-selected="false" data-k="sc">Scotland (9)</button>
+   <button role="tab" aria-selected="false" data-k="ni">Northern Ireland (10)</button>
+  </div>
+  <ul class="bh" id="bhlist"></ul>
+  <p class="src">Dates from GOV.UK data as reported by <a href="https://fedratecalc.com/uk/bank-holidays-2027/">FedRateCalc</a> and <a href="https://ukcalculator.com/bank-holidays-2027.html">UK Calculator</a>; always confirm on the official <a href="https://www.gov.uk/bank-holidays">GOV.UK bank holidays page</a>.</p>
+ </div>
+</section>
+
+<style>
+.tl{list-style:none;padding:0;margin:10px 0 0;border-left:4px solid var(--red);margin-left:8px}
+.tl li{position:relative;padding:0 0 18px 22px}.tl li::before{content:"";position:absolute;left:-11px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:4px solid var(--red)}
+.tl b.y{font:800 17px Archivo,sans-serif;color:var(--navy);display:block}
+.ongo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.ongo .card{border-top:5px solid var(--navy)}
+.status{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:99px;background:light-dark(#e7ecf8,#22305a);color:var(--navy);margin-bottom:6px}
+</style>
+<section class="band alt" id="empire">
+ <div class="wrap">
+  <h2>Empire and decolonization: the UK as the former colonizer</h2>
+  <p class="lede">Most countries profiled in this course were colonized. The UK is different: it ran the largest empire in history, and its national identity has been rebuilt around losing that empire. Decolonization here has two directions. Outward, it means reckoning with former colonies and territories. Inward, it means Scotland, Wales and Northern Ireland asserting their own identities within, or against, the Union.</p>
+
+  <div class="grid g2">
+   <div>
+    <h3>How leaders built a post-imperial identity</h3>
+    <ul class="tl">
+     <li><b class="y">1948</b>The NHS opens and the Empire Windrush docks in the same summer. A welfare state, not an empire, becomes the new source of national pride, and Commonwealth citizens arrive to help staff it.</li>
+     <li><b class="y">1949 onward</b>The Commonwealth is reshaped as a voluntary association of independent states, a way to keep ties without rule. Its 2026 summit in Antigua ran under the theme "Accelerating Partnerships and Investment for a Prosperous Commonwealth" (<a href="https://www.pm.gc.ca/en/node/54512">CHOGM 2026 communiqué</a>).</li>
+     <li><b class="y">1997 to 1999</b>Tony Blair's government hands Hong Kong to China, creates the Scottish Parliament and Welsh Assembly, and signs the Good Friday Agreement. "Cool Britannia" sells a modern, creative, multicultural Britain.</li>
+     <li><b class="y">2014</b>Schools in England are required to actively promote "fundamental British values": democracy, the rule of law, individual liberty, and mutual respect and tolerance of different faiths (<a href="https://www.gov.uk/government/publications/political-impartiality-in-schools/political-impartiality-in-schools">gov.uk</a>). Identity is defined by civic values rather than empire or ethnicity.</li>
+     <li><b class="y">2016</b>The Brexit vote. Supporters framed it as restored sovereignty and a "Global Britain"; critics saw nostalgia for imperial greatness. The debate is still a live fault line.</li>
+     <li><b class="y">2026</b>Prime Minister Andy Burnham says he is open to a formal apology for Britain's role in slavery while ruling out financial reparations (<a href="https://www.aljazeera.com/amp/news/2026/11/1/burnham-open-to-uk-slavery-apology-but-not-reparations-why-now">Al Jazeera</a>). At the Commonwealth summit in Antigua, the UK agreed to a structured, time-bound dialogue on the harms of the slave trade (<a href="https://www.irishnews.com/news/uk/uk-agrees-to-time-bound-talks-on-historical-harms-of-slave-trade-3BJKSS7ICZM6FBIRFBTKHMHJLM/">Irish News/PA</a>), and King Charles spoke of his "profound personal sorrow" without apologizing (<a href="https://www.aljazeera.com/amp/news/2026/11/3/uks-king-charles-expresses-profound-sorrow-over-transatlantic-slave-era">Al Jazeera</a>).</li>
+    </ul>
+   </div>
+   <div>
+    <h3>Decolonization still in progress</h3>
+    <div class="ongo">
+     <div class="card"><span class="status">Stalled</span><h3 style="margin-top:0">Chagos Islands</h3><p>Britain split the Chagos Archipelago from colonial Mauritius in 1965 and expelled its people to build a military base. A 2025 treaty would hand sovereignty to Mauritius and let Chagossians resettle, but it has not entered into force (<a href="https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays">Al Jazeera</a>); ratification was shelved in April 2026 under US pressure (<a href="https://worldview.stratfor.com/situation-report/mauritius-uk-minister-confirms-treaty-ratification-chagos-islands-handover-shelved">Stratfor</a>).</p></div>
+     <div class="card"><span class="status">In dialogue</span><h3 style="margin-top:0">Slavery and reparations</h3><p>CARICOM welcomed the apology talks but insists reparations stay on the table (<a href="https://www.jamaicaobserver.com/value-added-section/2026/10/31/caricom-uk-apology-slavery-welcomed-reparations-must-remain-table/">Jamaica Observer</a>). Caribbean leaders also press to end the territorial status of the UK's remaining island territories (<a href="https://wtop.com/world/2026/07/caribbean-leaders-press-for-slavery-reparations-end-of-islands-territorial-status/">AP via WTOP</a>).</p></div>
+     <div class="card"><span class="status">Partial</span><h3 style="margin-top:0">Looted objects</h3><p>London's Horniman Museum transferred ownership of 72 objects looted from Benin City in 1897 to Nigeria (<a href="https://www.horniman.ac.uk/story/horniman-to-return-ownership-of-benin-bronzes-to-nigeria/">Horniman</a>). The British Museum, which holds more than 900 Benin items, has resisted returns (<a href="https://ca.movies.yahoo.com/london-museum-returns-72-benin-160430083.html">Guardian via Yahoo</a>).</p></div>
+     <div class="card"><span class="status">Ongoing</span><h3 style="margin-top:0">The Windrush scandal</h3><p>Caribbean-born residents who had lived legally in Britain for decades were wrongly treated as illegal migrants. Compensation was reformed in January 2026 on the Windrush Commissioner's advice (<a href="https://www.gov.uk/government/news/greater-and-fastercompensationfor-windrush-victims">gov.uk</a>), yet survivors still call the scheme confusing and re-traumatising (<a href="https://committees.parliament.uk/writtenevidence/164046/html/">Windrush Commissioner</a>).</p></div>
+     <div class="card"><span class="status">Live question</span><h3 style="margin-top:0">Scotland and Wales</h3><p>In May 2026 the SNP won a fifth Scottish election but fell short of a majority (<a href="https://www.instituteforgovernment.org.uk/explainer/scottish-independence">Institute for Government</a>). In Wales, Plaid Cymru came first and Rhun ap Iorwerth became First Minister (<a href="https://www.councilofdeans.org.uk/2026/05/senedd-election-result-2026/">Council of Deans</a>), the first time Labour lost the lead since devolution (<a href="https://ukconstitutionallaw.org/2026/05/12/gareth-evans-the-senedd-election-what-are-the-next-steps-for-government-formation-in-wales/">UK Constitutional Law</a>). Reviving Welsh is part of the same story.</p></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.idg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.idg .card h3{color:var(--red)}
+.big{font:800 30px/1 Archivo,sans-serif;color:var(--navy);display:block;margin:2px 0 4px}
+</style>
+<section class="band" id="identity">
+ <div class="wrap">
+  <h2>Identity and belonging: who finds it easier, and who finds it harder</h2>
+  <p class="lede">Britain has strong anti-discrimination law and very diverse cities, and most newcomers find daily life welcoming. The data below shows where the pressure points are in 2026, for citizens and newcomers alike.</p>
+  <div class="idg">
+   <div class="card"><h3>Race and ethnicity</h3><span class="big">81.7%</span><p>of people in England and Wales identified as White in 2021, down from 86.0% in 2011; Asian Britons were the next largest group at 9.3% (<a href="https://ukdataservice.ac.uk/2022/12/05/new-census-2021-data-for-england-and-wales/">UK Data Service</a>). Police recorded 146,825 hate crimes in the year to March 2026, up 7% (<a href="https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026/hate-crime-england-and-wales-year-ending-march-2026">Home Office</a>), with record highs for racially and religiously motivated offences (<a href="https://www.expressandstar.com/uk-news/police-recorded-religious-and-race-hate-crimes-hit-record-high-9274466">PA via Express &amp; Star</a>).</p></div>
+   <div class="card"><h3>Religion</h3><span class="big">46.2%</span><p>described themselves as Christian in England and Wales in 2021, the first census where that fell below half (<a href="https://www.ons.gov.uk/news/news/census2021ethnicgroupnationalidentitylanguageandreligion">ONS</a>), while "no religion" rose to 37.2% (<a href="https://uk.news.yahoo.com/key-census-statistics-religion-ethnicity-120153485.html">PA via Yahoo</a>). Religious minorities are visible and organised, but Jewish people faced the highest rate of religious hate crime per head, with 3,162 recorded crimes, up 10% (<a href="https://www.jewishnews.co.uk/antisemitic-hate-crimes-rise-10-to-second-highest-level-on-record/amp/">Jewish News</a>).</p></div>
+   <div class="card"><h3>Gender</h3><span class="big">6.8%</span><p>was the full-time gender pay gap in April 2026, down from 7.2% and far below 16.4% twenty-five years ago (<a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/genderpaygapintheuk/2026">ONS</a>). Across all jobs the gap is 12.3%, largely because women do more part-time work (<a href="https://www.lexisnexis.co.uk/legal/news/ons-releases-uk-gender-pay-gap-data-for-2026">LexisNexis</a>). Scotland's full-time gap is under 1% (<a href="https://www.gov.scot/publications/annual-survey-of-hours-and-earnings-2026/pages/gender-pay-gap/">Scottish Government</a>).</p></div>
+   <div class="card"><h3>LGBTQ+ people</h3><span class="big">22nd of 49</span><p>is the UK's place on ILGA-Europe's 2026 Rainbow Map, scoring 44% (<a href="https://www.ilga-europe.org/report/rainbow-map-2026/">ILGA-Europe</a>). Same-sex marriage is legal and gay life is very visible, but the UK fell after the Supreme Court ruled in April 2025 that "sex" in the Equality Act means biological sex (<a href="https://www.ilga-europe.org/press-release/press-release-uk-joins-hungary-and-georgia-with-the-biggest-drops-on-annual-lgbti-rights-ranking/">ILGA-Europe</a>). ILGA now lists the UK among countries where legal gender recognition is practically impossible (<a href="https://rainbowmap.ilga-europe.org/">Rainbow Map</a>). Trans people should research access to single-sex spaces and healthcare before moving.</p></div>
+   <div class="card"><h3>Migrants, students and expats</h3><span class="big">5 → 10 years</span><p>is the planned standard wait for permanent settlement (<a href="https://www.kingsleynapley.co.uk/?p=21993">Kingsley Napley</a>), and the Graduate visa shrinks to 18 months in 2027. Immigration is now the defining political issue: Reform UK won 17 seats in Scotland's 2026 election from none before (<a href="https://www.parliament.scot/chamber-and-committees/research-prepared-for-parliament/research-briefings/2026/5/12/sb-2626/the-result">Scottish Parliament</a>) and came second in Wales (<a href="https://www.councilofdeans.org.uk/2026/05/senedd-election-result-2026/">Council of Deans</a>). Expect more paperwork, more cost, and occasional hostility, alongside many people who are glad you came.</p></div>
+   <div class="card"><h3>Class and accent</h3><span class="big">Listen</span><p>Class is a quieter but very real British identity. Accent, school and even word choice can signal background, and many British people notice these signals instantly. Newcomers are often placed outside the class system, which can be freeing, but it helps to know that a "posh" or regional accent carries meaning for locals that it will not carry for you.</p><p class="src">Commentary, not a statistic.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.vg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.voice{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column}
+.voice .who{font:800 17px Archivo,sans-serif;color:var(--navy)}.voice .meta{font-size:13.5px;color:var(--mute);margin-bottom:8px}
+.voice ul{padding-left:1.1em;margin:.2em 0 .8em}.voice li{margin:.3em 0;font-size:15.5px}.voice a.go{margin-top:auto;font-weight:700;font-size:14.5px}
+</style>
+<section class="band alt" id="voices">
+ <div class="wrap">
+  <h2>Voices: advice from people who have done it</h2>
+  <p class="lede">Collected from published first-hand accounts and paraphrased. Follow the links for the full stories.</p>
+  <div class="vg">
+   <div class="voice"><div class="who">Andrew Samtoy</div><div class="meta">American, moved to the UK ten years ago, now in Edinburgh</div><ul>
+    <li>Keep a US mailing address and US bank account; they make taxes, banking and retirement accounts easier.</li>
+    <li>Set up backup two-factor authentication before you leave, since some US banks reject foreign phone numbers.</li>
+    <li>Missing home and comparing everything is normal. Plan how you will stay close to people.</li></ul>
+    <a class="go" href="https://www.aol.com/news/moved-us-uk-10-years-145943621.html">Read on Business Insider via AOL</a></div>
+   <div class="voice"><div class="who">Kim Davis</div><div class="meta">CNN writer, New York to London, nearly 20 years</div><ul>
+    <li>Learn the British words before you go; some American ones cause embarrassing mix-ups.</li>
+    <li>Arguing about spelling and pronunciation is a battle not worth winning.</li>
+    <li>Get used to teasing and self-deprecating humour, and laugh at yourself.</li></ul>
+    <a class="go" href="https://abc17news.com/?p=1224020">Read the CNN piece</a></div>
+   <div class="voice"><div class="who">Amanda</div><div class="meta">American in London since 2011, arrived for a master's</div><ul>
+    <li>Building a support network was the hardest part; even locals struggle to meet people in London.</li>
+    <li>Budget more money and time for visas than you expect, and consider an immigration lawyer.</li>
+    <li>She has missed holidays, weddings and births back home, and leans on social media to stay close.</li></ul>
+    <a class="go" href="https://www.expatfocus.com/united-kingdom/expat-experiences/amanda-london-3133">Read on Expat Focus</a></div>
+   <div class="voice"><div class="who">The Portable Wife</div><div class="meta">American couple who moved to London in 2018</div><ul>
+    <li>A US citizen cannot simply move to the UK; you need a visa, which can take weeks to months.</li>
+    <li>US taxes do not stop. They hired a UK/US expat tax firm, which cost around $2,000, for their US returns.</li>
+    <li>Check that your research on long-term status is current; their early reading was out of date.</li></ul>
+    <a class="go" href="https://theportablewife.com/living-abroad/moving-to-london/moving-to-london-from-us-7-things/">Read the blog</a></div>
+   <div class="voice"><div class="who">Indian professionals in the UK</div><div class="meta">Doctors and managers who trained in India</div><ul>
+    <li>An international GP found NHS primary care built on multidisciplinary teamwork with little hierarchy, where everyone has each other's back.</li>
+    <li>A University of Edinburgh study of ten Indian expatriates found culture shock came from self-accountability and short-term targets in British firms, compared with stricter hierarchy at home.</li></ul>
+    <a class="go" href="https://rcgp.org.uk/blog/experiences-from-the-past">Read the RCGP blog</a> <a class="go" href="https://www.business-school.ed.ac.uk/collaborate/dissertation-executive-summaries/exploring-the-reasons-for-culture-shock-faced-by-indian-expatriates-in-the-uk">Read the study summary</a></div>
+   <div class="voice"><div class="who">An American in London</div><div class="meta">Writing for Made in Shoreditch</div><ul>
+    <li>Expected to stand out as a foreigner, but London is so global that nobody cares where you are from.</li>
+    <li>Rain and grey skies are real; the cure is to get out of the house anyway.</li></ul>
+    <a class="go" href="https://madeinshoreditch.co.uk/?p=76777">Read the article</a></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.srcs{columns:2 360px;column-gap:32px;font-size:14px;padding-left:1.2em}.srcs li{margin:.35em 0;break-inside:avoid}
+footer{background:light-dark(#012169,#0a1838);color:#d8def0;padding:28px max(5vw,16px);font-size:14px}footer a{color:#fff}
+</style>
+<section class="band" id="sources">
+ <div class="wrap">
+  <h2>Sources</h2>
+  <p class="small">Every fact on this page links to its source in place. The main references are collected here. Immigration rules change often: check GOV.UK before acting on anything.</p>
+  <ol class="srcs">
+   <li><a href="https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/bulletins/annualmidyearpopulationestimates/latest">ONS, Population estimates for the UK and its nations: mid-2025</a></li>
+   <li><a href="https://en.wikipedia.org/wiki/Geography_of_the_United_Kingdom">Geography of the United Kingdom</a></li>
+   <li><a href="https://www.thestar.co.uk/news/politics/sheffield-uks-big-cities-9254224">The Star, UK big cities (ONS mid-2025)</a></li>
+   <li><a href="https://www.gov.uk/skilled-worker-visa">GOV.UK, Skilled Worker visa</a> and <a href="https://www.grapelaw.com/blog/uk-immigration/skilled-worker-visa-salary-threshold">Grapelaw salary guide</a></li>
+   <li><a href="https://www.gla.ac.uk/international/support/visasandimmigration/graduatevisainformation">University of Glasgow, Graduate visa changes</a></li>
+   <li><a href="https://www.gov.uk/youth-mobility/eligibility">GOV.UK, Youth Mobility Scheme</a> and <a href="https://www.gov.uk/guidance/india-young-professionals-scheme-visa-ballot-system">India Young Professionals ballot</a></li>
+   <li><a href="https://www.gov.uk/global-talent-digital-technology">GOV.UK, Global Talent visa</a></li>
+   <li><a href="https://bunac.org/intern-in-britain">BUNAC, Intern in Britain</a></li>
+   <li><a href="https://www.farrer.co.uk/news-and-insights/earned-settlement-what-will-the-changes-mean-for-you/">Farrer &amp; Co, Earned settlement</a></li>
+   <li><a href="https://www.davidsonmorris.com/immigration-health-surcharge/">DavidsonMorris, Immigration Health Surcharge</a></li>
+   <li><a href="https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta">GOV.UK, Electronic Travel Authorisation</a></li>
+   <li><a href="https://learnwelsh.cymru/learning/learn-welsh-courses/">National Centre for Learning Welsh</a></li>
+   <li><a href="https://ar.wal.unesco.org/node/73567">UNESCO World Atlas of Languages, Welsh</a></li>
+   <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8994447/table/tbl0005">Hofstede scores (PMC table)</a></li>
+   <li><a href="https://www.gov.uk/bank-holidays">GOV.UK, Bank holidays</a></li>
+   <li><a href="https://www.aljazeera.com/news/2026/10/2/uk-mauritius-chagos-sovereignty-deal-stalls-amid-fears-of-further-delays">Al Jazeera, Chagos deal stalls</a></li>
+   <li><a href="https://www.irishnews.com/news/uk/uk-agrees-to-time-bound-talks-on-historical-harms-of-slave-trade-3BJKSS7ICZM6FBIRFBTKHMHJLM/">Irish News/PA, UK agrees to slavery talks</a></li>
+   <li><a href="https://www.horniman.ac.uk/story/horniman-to-return-ownership-of-benin-bronzes-to-nigeria/">Horniman Museum, Benin bronzes</a></li>
+   <li><a href="https://www.gov.uk/government/news/greater-and-fastercompensationfor-windrush-victims">GOV.UK, Windrush compensation reforms</a></li>
+   <li><a href="https://www.instituteforgovernment.org.uk/explainer/scottish-independence">Institute for Government, Scottish independence</a></li>
+   <li><a href="https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026/hate-crime-england-and-wales-year-ending-march-2026">Home Office, Hate crime to March 2026</a></li>
+   <li><a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/bulletins/genderpaygapintheuk/2026">ONS, Gender pay gap 2026</a></li>
+   <li><a href="https://www.ilga-europe.org/report/rainbow-map-2026/">ILGA-Europe, Rainbow Map 2026</a></li>
+   <li><a href="https://www.aol.com/news/moved-us-uk-10-years-145943621.html">Business Insider, Andrew Samtoy</a>; <a href="https://abc17news.com/?p=1224020">CNN, Kim Davis</a>; <a href="https://www.expatfocus.com/united-kingdom/expat-experiences/amanda-london-3133">Expat Focus, Amanda</a></li>
+  </ol>
+ </div>
+</section>
+<footer><div class="wrap">Living and Working in the UK · a student resource center for EAPP 3520 · Map drawn from <a href="https://github.com/nvkelso/natural-earth-vector">Natural Earth</a> public-domain data · <a href="#top">Back to top</a></div></footer>
+
+<script>
+{
+const pop=[["England",58834800,"#d9485f"],["Scotland",5545500,"#2b4ea2"],["Wales",3175200,"#2f8f5b"],["Northern Ireland",1928400,"#7a6aa8"]];
+const mx=pop[0][1];
+document.getElementById('popbars').innerHTML=pop.map(([n,v,c])=>`<div class="row"><span>${n}</span><div class="bar"><i style="width:${Math.max(2,v/mx*100).toFixed(1)}%;background:${c}"></i></div><span class="v">${(v/1e6).toFixed(2)} m</span></div>`).join('');
+const hof=[["Individualism","UK",89],["","US",91],["Uncertainty avoidance","UK",35],["","US",46]];
+document.getElementById('hof').innerHTML=hof.map(([d,c,v])=>`<div class="row"><span>${d?'<b>'+d+'</b><br>':''}${c}</span><div class="bar"><i style="width:${v}%;background:${c==='UK'?'var(--red)':'var(--navy)'}"></i></div><span class="v" style="text-align:right;font-weight:700">${v}</span></div>`).join('');
+
+const bh={ew:[["1 Jan","New Year's Day"],["26 Mar","Good Friday"],["29 Mar","Easter Monday"],["3 May","Early May bank holiday"],["31 May","Spring bank holiday"],["30 Aug","Summer bank holiday"],["27 Dec","Christmas Day (substitute)"],["28 Dec","Boxing Day (substitute)"]],
+ sc:[["1 Jan","New Year's Day"],["4 Jan","2 January (substitute)"],["26 Mar","Good Friday"],["3 May","Early May bank holiday"],["31 May","Spring bank holiday"],["2 Aug","Summer bank holiday"],["30 Nov","St Andrew's Day"],["27 Dec","Christmas Day (substitute)"],["28 Dec","Boxing Day (substitute)"]],
+ ni:[["1 Jan","New Year's Day"],["17 Mar","St Patrick's Day"],["26 Mar","Good Friday"],["29 Mar","Easter Monday"],["3 May","Early May bank holiday"],["31 May","Spring bank holiday"],["12 Jul","Battle of the Boyne (Orangemen's Day)"],["30 Aug","Summer bank holiday"],["27 Dec","Christmas Day (substitute)"],["28 Dec","Boxing Day (substitute)"]]};
+const list=document.getElementById('bhlist'),tabs=[...document.querySelectorAll('#bhtabs button')];
+const showBh=k=>{list.innerHTML=bh[k].map(([d,n])=>`<li><time>${d}</time> ${n}</li>`).join('');tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.k===k))};
+tabs.forEach(t=>t.addEventListener('click',()=>showBh(t.dataset.k)));showBh('ew');
+
+const Q=[["What does \"Diolch\" mean?",["Hello","Thank you","Goodbye"],1,"Diolch is thank you. The ch is the throaty sound in \"loch\"."],
+ ["How is a single \"f\" pronounced in Welsh?",["Like English f","Like English v","It is silent"],1,"One f sounds like v; double ff sounds like f."],
+ ["Why does \"Cymru\" become \"Gymru\" in \"Croeso i Gymru\"?",["A spelling mistake","Mutation after \"i\" (to)","It means a different place"],1,"Welsh mutates the first letter of some words after small words like \"i\"."],
+ ["You want to say good night. You say...",["Nos da","Bore da","Hwyl"],0,"Nos da is good night; bore da is good morning; hwyl is bye."]];
+let qi=0,score=0,done=false;
+const qq=document.getElementById('qq'),qo=document.getElementById('qo'),qf=document.getElementById('qf'),qs=document.getElementById('qs'),qn=document.getElementById('qn');
+const showQ=()=>{done=false;const [q,o]=Q[qi];qq.textContent=`${qi+1}. ${q}`;qf.textContent='';qs.textContent=`Score: ${score} of ${Q.length}`;qo.innerHTML='';o.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',()=>pick(i,b));qo.appendChild(b)});qn.textContent=qi<Q.length-1?'Next question':'Start again'};
+const pick=(i,b)=>{if(done)return;done=true;const [,,a,ex]=Q[qi];const bs=[...qo.children];bs[a].classList.add('ok');if(i===a){score++;qf.textContent='Da iawn! '+ex}else{b.classList.add('no');qf.textContent='Not quite. '+ex}qs.textContent=`Score: ${score} of ${Q.length}`};
+qn.addEventListener('click',()=>{if(qi<Q.length-1){qi++}else{qi=0;score=0}showQ()});
+showQ();
+}
+</script>
+</body>
+</html>
